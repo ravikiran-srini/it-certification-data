@@ -14,9 +14,10 @@ Licence: [CC BY 4.0](LICENSE). You may copy, share and adapt the data, also comm
 | `data/new-certifications/` | `new-certifications.csv` / `.json` | Exams launched in 2026 (new, new version, beta) and exams announced but not open yet | [New certifications 2026](https://ravikirans.com/new-certifications-2026/) |
 | `data/beta-exams/` | `beta-exams.csv` / `.json` | Beta exams you can book now: beta price, last day, how to book | [Beta certification exams](https://ravikirans.com/beta-certification-exams/) |
 | `data/prices/` | `exam-prices.csv` / `.json` | Exam price in US$ per exam, with level | [Certification exam prices](https://ravikirans.com/certification-exam-prices/) |
+| `data/prices/` | `exam-prices-by-level.csv` / `.json` | Vendors that set one price per level, not per exam (for example Fortinet NSE levels), in US$ | [Certification exam prices](https://ravikirans.com/certification-exam-prices/) |
 | `data/prices/` | `exam-prices-regional.csv` / `.json` | Prices by region or country, in the vendor's own currency (never converted); `countries` lists ISO 3166 codes, empty = the region named in `region` | [Certification exam prices](https://ravikirans.com/certification-exam-prices/) |
 | `data/vouchers/` | `exam-vouchers-discounts.csv` / `.json` | Free exams, student, retake, holder and beta discounts run by the vendors themselves | [Exam vouchers and discounts](https://ravikirans.com/certification-exam-vouchers-discounts/) |
-| `data/exam-changes/` | `YYYY-MM.csv` / `.json` | Every exam change in that month: launched, beta, new version, retired, objectives updated, renamed | [Exam changes log](https://ravikirans.com/exam-changes-log/) (one page per month) |
+| `data/exam-changes/` | `YYYY-MM.csv` / `.json` | Every exam change in that month: launched, beta, new version, retired, objectives updated, renamed | [Exam changes log](https://ravikirans.com/exam-changes-log/) (one page per month; a past month's file stops changing once its page is final) |
 
 Each JSON file has `title`, `page` (the live page), `last_updated` (the day its rows last changed), `license`,
 `attribution`, `row_count`, `columns` and `rows`. Each CSV has the same columns plus `last_updated` as the last column.

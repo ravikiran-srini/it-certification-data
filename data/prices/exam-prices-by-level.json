@@ -1,0 +1,47 @@
+{
+ "title": "IT certification exam prices set by level, not per exam (US$)",
+ "page": "https://ravikirans.com/certification-exam-prices/",
+ "last_updated": "2026-12-18",
+ "license": "CC BY 4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Data from ravikirans.com (https://ravikirans.com/certification-exam-prices/) licensed CC BY 4.0",
+ "row_count": 3,
+ "columns": [
+  "vendor",
+  "level",
+  "price",
+  "currency",
+  "vendor_note",
+  "vendor_source_url",
+  "checked"
+ ],
+ "rows": [
+  {
+   "vendor": "Fortinet",
+   "level": "NSE 4-6 exams",
+   "price": "210",
+   "currency": "USD",
+   "vendor_note": "Fortinet prices by NSE level, not per exam: NSE 4-6 exams US$210, NSE 7 exams US$420, NSE 8 Practical exams US$840 (from 2 November 2026; tax not included)",
+   "vendor_source_url": "https://helpdesk.training.fortinet.com/support/solutions/articles/73000672897-nse-certification-program-notice-changes-to-exam-fees",
+   "checked": "2026-12-14"
+  },
+  {
+   "vendor": "Fortinet",
+   "level": "NSE 7 exams",
+   "price": "420",
+   "currency": "USD",
+   "vendor_note": "Fortinet prices by NSE level, not per exam: NSE 4-6 exams US$210, NSE 7 exams US$420, NSE 8 Practical exams US$840 (from 2 November 2026; tax not included)",
+   "vendor_source_url": "https://helpdesk.training.fortinet.com/support/solutions/articles/73000672897-nse-certification-program-notice-changes-to-exam-fees",
+   "checked": "2026-12-14"
+  },
+  {
+   "vendor": "Fortinet",
+   "level": "NSE 8 Practical exams",
+   "price": "840",
+   "currency": "USD",
+   "vendor_note": "Fortinet prices by NSE level, not per exam: NSE 4-6 exams US$210, NSE 7 exams US$420, NSE 8 Practical exams US$840 (from 2 November 2026; tax not included)",
+   "vendor_source_url": "https://helpdesk.training.fortinet.com/support/solutions/articles/73000672897-nse-certification-program-notice-changes-to-exam-fees",
+   "checked": "2026-12-14"
+  }
+ ]
+}
