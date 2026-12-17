@@ -5,7 +5,7 @@
  "license": "CC BY 4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Data from ravikirans.com (https://ravikirans.com/certification-retirements/) licensed CC BY 4.0",
- "row_count": 172,
+ "row_count": 175,
  "columns": [
   "status",
   "vendor",
@@ -439,6 +439,48 @@
    "replacement_names": "Adobe Marketo Engage Business Practitioner Professional",
    "replacement_note": "",
    "vendor_source_url": "https://certification.adobe.com/certification/digital-marketer-professional/1293",
+   "study_guide_url": ""
+  },
+  {
+   "status": "retired",
+   "vendor": "Adobe",
+   "exam_code": "AD0-E458",
+   "exam_name": "Adobe Audience Manager Business Practitioner Professional",
+   "last_exam_day": "2026-10-25",
+   "last_exam_day_text": "",
+   "date_note": "",
+   "replacement_codes": "",
+   "replacement_names": "",
+   "replacement_note": "Not named yet",
+   "vendor_source_url": "https://certification.adobe.com/certification/adobe-audience-business-practitioner-professional/188",
+   "study_guide_url": ""
+  },
+  {
+   "status": "retired",
+   "vendor": "Adobe",
+   "exam_code": "AD0-E457",
+   "exam_name": "Adobe Audience Manager Business Practitioner Expert",
+   "last_exam_day": "2026-10-25",
+   "last_exam_day_text": "",
+   "date_note": "",
+   "replacement_codes": "",
+   "replacement_names": "",
+   "replacement_note": "Not named yet",
+   "vendor_source_url": "https://certification.adobe.com/certification/adobe-audience-manager-business-practitioner-expert/188",
+   "study_guide_url": ""
+  },
+  {
+   "status": "retired",
+   "vendor": "Adobe",
+   "exam_code": "AD0-E454",
+   "exam_name": "Adobe Audience Manager Architect Master",
+   "last_exam_day": "2026-10-25",
+   "last_exam_day_text": "",
+   "date_note": "",
+   "replacement_codes": "",
+   "replacement_names": "",
+   "replacement_note": "Not named yet",
+   "vendor_source_url": "https://certification.adobe.com/certification/audience-manager-architect-master/186",
    "study_guide_url": ""
   },
   {
