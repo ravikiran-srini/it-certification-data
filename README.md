@@ -20,7 +20,8 @@ Licence: [CC BY 4.0](LICENSE). You may copy, share and adapt the data, also comm
 
 Each JSON file has `title`, `page` (the live page), `last_updated` (the day its rows last changed), `license`,
 `attribution`, `row_count`, `columns` and `rows`. Each CSV has the same columns plus `last_updated` as the last column.
-Dates are ISO (`2026-12-31`); a vendor that gives only a month or a year has `2026-12` or `2027`.
+Dates are ISO (`2026-12-31`); a vendor that gives only a month or a year has `2026-12` or `2027`. `status` columns
+(upcoming / retired, launched / announced, in force) are as of `last_updated`.
 
 ## Where the data comes from
 
