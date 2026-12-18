@@ -1,11 +1,11 @@
 {
  "title": "New IT certifications: launched in 2026 and announced",
  "page": "https://ravikirans.com/new-certifications-2026/",
- "last_updated": "2026-12-18",
+ "last_updated": "2026-12-19",
  "license": "CC BY 4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Data from ravikirans.com (https://ravikirans.com/new-certifications-2026/) licensed CC BY 4.0",
- "row_count": 112,
+ "row_count": 114,
  "columns": [
   "status",
   "vendor",
@@ -74,6 +74,19 @@
   },
   {
    "status": "announced",
+   "vendor": "Snowflake",
+   "exam_code": "GES-C03",
+   "exam_name": "SnowPro Specialty: Gen AI",
+   "type": "new version",
+   "date": "2027-01-20",
+   "beta_date": "",
+   "ga_date": "2027-01-20",
+   "replaces": "GES-C02",
+   "vendor_source_url": "https://publish-p93462-e887935.adobeaemcloud.com/content/dam/GenAIGES-C03FAQS.pdf",
+   "study_guide_url": ""
+  },
+  {
+   "status": "announced",
    "vendor": "Linux Foundation",
    "exam_code": "OSCA",
    "exam_name": "OpenSearch Certified Associate",
@@ -123,6 +136,19 @@
    "replaces": "",
    "vendor_source_url": "https://www.isc2.org/Insights/2026/10/isc2-releases-ai-security-certification-pilot-exam-outline",
    "study_guide_url": ""
+  },
+  {
+   "status": "launched",
+   "vendor": "UiPath",
+   "exam_code": "UiPath-AACPv1",
+   "exam_name": "UiPath Certified Professional Agentic Automation Cartographer",
+   "type": "new",
+   "date": "2026-12-16",
+   "beta_date": "",
+   "ga_date": "2026-12-16",
+   "replaces": "",
+   "vendor_source_url": "https://forum.uipath.com/t/uipath-cartographer-professional-certification-50-off-for-3-months/5797346",
+   "study_guide_url": "https://ravikirans.com/uipath-certified-professional-agentic-automation-cartographer-professional-study-guide/"
   },
   {
    "status": "launched",

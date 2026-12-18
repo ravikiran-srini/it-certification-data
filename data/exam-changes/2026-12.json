@@ -1,11 +1,11 @@
 {
  "title": "IT certification exam changes, 2026-12",
  "page": "https://ravikirans.com/exam-changes-log/december-2026/",
- "last_updated": "2026-12-18",
+ "last_updated": "2026-12-19",
  "license": "CC BY 4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Data from ravikirans.com (https://ravikirans.com/exam-changes-log/december-2026/) licensed CC BY 4.0",
- "row_count": 26,
+ "row_count": 27,
  "columns": [
   "month",
   "vendor",
@@ -357,6 +357,19 @@
    "what_changed": "New version of ARA-C01 available.",
    "vendor_source_url": "https://publish-p93462-e887935.adobeaemcloud.com/content/dam/ArchitectARA-C02FAQS.pdf",
    "study_guide_url": "https://ravikirans.com/snowpro-advanced-architect-ara-c02-study-guide/"
+  },
+  {
+   "month": "2026-12",
+   "vendor": "UiPath",
+   "change": "Launched",
+   "exam_code": "UiPath-AACPv1",
+   "exam_name": "UiPath Certified Professional Agentic Automation Cartographer",
+   "date": "2026-12-16",
+   "date_text": "",
+   "status": "in force",
+   "what_changed": "New certification exam available.",
+   "vendor_source_url": "https://forum.uipath.com/t/uipath-cartographer-professional-certification-50-off-for-3-months/5797346",
+   "study_guide_url": "https://ravikirans.com/uipath-certified-professional-agentic-automation-cartographer-professional-study-guide/"
   }
  ]
 }
