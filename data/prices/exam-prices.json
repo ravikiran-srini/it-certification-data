@@ -1,7 +1,7 @@
 {
  "title": "IT certification exam prices (US$)",
  "page": "https://ravikirans.com/certification-exam-prices/",
- "last_updated": "2026-12-18",
+ "last_updated": "2026-12-19",
  "license": "CC BY 4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Data from ravikirans.com (https://ravikirans.com/certification-exam-prices/) licensed CC BY 4.0",
@@ -2270,7 +2270,7 @@
    "vendor_source": "Exam page",
    "vendor_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/d365-contact-center-ai-engineer-associate/",
    "checked": "2026-12-14",
-   "study_guide_url": ""
+   "study_guide_url": "https://ravikirans.com/microsoft-dynamics-365-contact-center-ai-engineer-associate-study-guide/"
   },
   {
    "vendor": "Microsoft",
