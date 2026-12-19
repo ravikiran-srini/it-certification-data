@@ -5,7 +5,7 @@
  "license": "CC BY 4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Data from ravikirans.com (https://ravikirans.com/certification-retirements/) licensed CC BY 4.0",
- "row_count": 175,
+ "row_count": 176,
  "columns": [
   "status",
   "vendor",
@@ -104,6 +104,20 @@
    "replacement_note": "",
    "vendor_source_url": "https://community.atlassian.com/forums/discussion/3284331/certification-updates-upcoming-changes-to-the-jira-cloud-administration-exams",
    "study_guide_url": "https://ravikirans.com/atlassian-certified-professional-jira-administration-for-cloud-study-guide/"
+  },
+  {
+   "status": "upcoming",
+   "vendor": "SAP",
+   "exam_code": "",
+   "exam_name": "SAP Certified - SAP Build Developer",
+   "last_exam_day": "2027-01-26",
+   "last_exam_day_text": "",
+   "date_note": "",
+   "replacement_codes": "",
+   "replacement_names": "",
+   "replacement_note": "Not named yet",
+   "vendor_source_url": "https://learning.sap.com/certifications/sap-certified-associate-low-code-no-code-developer-sap-build",
+   "study_guide_url": ""
   },
   {
    "status": "upcoming",
