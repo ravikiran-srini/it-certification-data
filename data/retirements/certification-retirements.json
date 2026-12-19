@@ -1,7 +1,7 @@
 {
  "title": "IT certification retirements: retiring soon and retired in the last 12 months",
  "page": "https://ravikirans.com/certification-retirements/",
- "last_updated": "2026-12-18",
+ "last_updated": "2026-12-19",
  "license": "CC BY 4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Data from ravikirans.com (https://ravikirans.com/certification-retirements/) licensed CC BY 4.0",
@@ -1265,7 +1265,7 @@
    "replacement_names": "Microsoft Certified: Dynamics 365 Sales AI Consultant Associate",
    "replacement_note": "",
    "vendor_source_url": "https://techcommunity.microsoft.com/blog/skills-hub-blog/microsoft-credentials-roundup-june-2026/4528350",
-   "study_guide_url": ""
+   "study_guide_url": "https://ravikirans.com/dynamics-365-sales-ai-consultant-study-guide/"
   },
   {
    "status": "retired",
