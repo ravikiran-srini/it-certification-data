@@ -5,7 +5,7 @@
  "license": "CC BY 4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Data from ravikirans.com (https://ravikirans.com/exam-changes-log/december-2026/) licensed CC BY 4.0",
- "row_count": 27,
+ "row_count": 29,
  "columns": [
   "month",
   "vendor",
@@ -20,6 +20,32 @@
   "study_guide_url"
  ],
  "rows": [
+  {
+   "month": "2026-12",
+   "vendor": "Anthropic",
+   "change": "Objectives updated",
+   "exam_code": "",
+   "exam_name": "Claude Certified Associate – Foundations (CCAO-F)",
+   "date": "2026-12-07",
+   "date_text": "",
+   "status": "in force",
+   "what_changed": "Guide v1.1 (Dec 7 2026): 6 domains replace 7, objectives replaced by skill areas, weights reset.",
+   "vendor_source_url": "https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946609/Claude_Certified_Associate_-_Foundations_Exam_Guide_Updated_Dec_7.pdf",
+   "study_guide_url": ""
+  },
+  {
+   "month": "2026-12",
+   "vendor": "Anthropic",
+   "change": "Objectives updated",
+   "exam_code": "",
+   "exam_name": "Claude Certified Architect – Professional Study Guide – CCAR-P Exam",
+   "date": "2026-12-07",
+   "date_text": "",
+   "status": "in force",
+   "what_changed": "Exam guide v1.1 effective 2026-12-07: new objective list, reweighted domains (Integration 21%), 70 items.",
+   "vendor_source_url": "https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946420/Claude_Certified_Architect_-_Professional_Exam_Guide_Updated_Dec_7.pdf",
+   "study_guide_url": ""
+  },
   {
    "month": "2026-12",
    "vendor": "AWS",
