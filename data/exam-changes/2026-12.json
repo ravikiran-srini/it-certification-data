@@ -1,7 +1,7 @@
 {
  "title": "IT certification exam changes, 2026-12",
  "page": "https://ravikirans.com/exam-changes-log/december-2026/",
- "last_updated": "2026-12-19",
+ "last_updated": "2026-12-21",
  "license": "CC BY 4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Data from ravikirans.com (https://ravikirans.com/exam-changes-log/december-2026/) licensed CC BY 4.0",
@@ -283,13 +283,13 @@
   {
    "month": "2026-12",
    "vendor": "Salesforce",
-   "change": "Announced",
+   "change": "Launched",
    "exam_code": "",
    "exam_name": "Salesforce Certified AIforce Foundations",
    "date": "2026-12-21",
    "date_text": "",
-   "status": "upcoming",
-   "what_changed": "New certification exam announced, not open yet.",
+   "status": "in force",
+   "what_changed": "New certification exam available.",
    "vendor_source_url": "https://help.salesforce.com/s/articleView?id=005465418&type=1",
    "study_guide_url": "https://ravikirans.com/salesforce-certified-aiforce-foundations-study-guide/"
   },

@@ -1,7 +1,7 @@
 {
  "title": "New IT certifications: launched in 2026 and announced",
  "page": "https://ravikirans.com/new-certifications-2026/",
- "last_updated": "2026-12-19",
+ "last_updated": "2026-12-21",
  "license": "CC BY 4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Data from ravikirans.com (https://ravikirans.com/new-certifications-2026/) licensed CC BY 4.0",
@@ -20,19 +20,6 @@
   "study_guide_url"
  ],
  "rows": [
-  {
-   "status": "announced",
-   "vendor": "Salesforce",
-   "exam_code": "",
-   "exam_name": "Salesforce Certified AIforce Foundations",
-   "type": "new",
-   "date": "2026-12-21",
-   "beta_date": "",
-   "ga_date": "",
-   "replaces": "",
-   "vendor_source_url": "https://help.salesforce.com/s/articleView?id=005465418&type=1",
-   "study_guide_url": ""
-  },
   {
    "status": "announced",
    "vendor": "Fortinet",
@@ -136,6 +123,19 @@
    "replaces": "",
    "vendor_source_url": "https://www.isc2.org/Insights/2026/10/isc2-releases-ai-security-certification-pilot-exam-outline",
    "study_guide_url": ""
+  },
+  {
+   "status": "launched",
+   "vendor": "Salesforce",
+   "exam_code": "",
+   "exam_name": "Salesforce Certified AIforce Foundations",
+   "type": "new",
+   "date": "2026-12-21",
+   "beta_date": "",
+   "ga_date": "",
+   "replaces": "",
+   "vendor_source_url": "https://help.salesforce.com/s/articleView?id=005465418&type=1",
+   "study_guide_url": "https://ravikirans.com/salesforce-certified-aiforce-foundations-study-guide/"
   },
   {
    "status": "launched",
