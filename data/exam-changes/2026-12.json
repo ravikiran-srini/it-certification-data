@@ -5,7 +5,7 @@
  "license": "CC BY 4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Data from ravikirans.com (https://ravikirans.com/exam-changes-log/december-2026/) licensed CC BY 4.0",
- "row_count": 30,
+ "row_count": 31,
  "columns": [
   "month",
   "vendor",
@@ -123,6 +123,19 @@
    "what_changed": "Last day to take the exam. Replaced by CS0-004. Japanese, Portuguese and Spanish versions retire 23 March 2027.",
    "vendor_source_url": "https://www.comptia.org/en-us/certifications/cybersecurity-analyst/v3/",
    "study_guide_url": "https://ravikirans.com/comptia-cysa-plus-cs0-004-study-guide/"
+  },
+  {
+   "month": "2026-12",
+   "vendor": "Databricks",
+   "change": "Objectives updated",
+   "exam_code": "",
+   "exam_name": "Databricks Certified Machine Learning Associate",
+   "date": "2026-12-09",
+   "date_text": "",
+   "status": "in force",
+   "what_changed": "New exam guide dated 2026-12-09: reweighted sections, AutoML/Hyperopt objectives removed, Optuna, SHAP, drift and other objectives added.",
+   "vendor_source_url": "https://www.databricks.com/sites/default/files/2026-11/Databricks-Certified-Machine-Learning-Associate-Transition-Exam-Guide-Dec-9-2026.pdf",
+   "study_guide_url": "https://ravikirans.com/databricks-certified-machine-learning-associate-study-guide/"
   },
   {
    "month": "2026-12",
