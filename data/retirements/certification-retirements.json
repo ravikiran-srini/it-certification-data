@@ -1,7 +1,7 @@
 {
  "title": "IT certification retirements: retiring soon and retired in the last 12 months",
  "page": "https://ravikirans.com/certification-retirements/",
- "last_updated": "2026-12-20",
+ "last_updated": "2026-12-22",
  "license": "CC BY 4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Data from ravikirans.com (https://ravikirans.com/certification-retirements/) licensed CC BY 4.0",
@@ -197,11 +197,11 @@
    "last_exam_day": "2027-02-28",
    "last_exam_day_text": "",
    "date_note": "",
-   "replacement_codes": "GES-C03",
-   "replacement_names": "SnowPro® Specialty: Gen AI (GES-C03)",
-   "replacement_note": "",
+   "replacement_codes": "",
+   "replacement_names": "",
+   "replacement_note": "Not named yet",
    "vendor_source_url": "https://learn.snowflake.com/en/certifications/snowpro-GenAI-C02/",
-   "study_guide_url": "https://ravikirans.com/snowpro-specialty-gen-ai-ges-c03-study-guide/"
+   "study_guide_url": ""
   },
   {
    "status": "upcoming",
