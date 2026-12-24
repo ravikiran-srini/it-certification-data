@@ -1,7 +1,7 @@
 {
  "title": "IT certification exam prices (US$)",
  "page": "https://ravikirans.com/certification-exam-prices/",
- "last_updated": "2026-12-23",
+ "last_updated": "2026-12-24",
  "license": "CC BY 4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Data from ravikirans.com (https://ravikirans.com/certification-exam-prices/) licensed CC BY 4.0",
@@ -2855,7 +2855,7 @@
    "vendor_source": "NVIDIA certification page",
    "vendor_source_url": "https://www.nvidia.com/en-us/learn/certification/",
    "checked": "2026-12-14",
-   "study_guide_url": ""
+   "study_guide_url": "https://ravikirans.com/nvidia-certified-associate-ai-model-and-application-development-study-guide/"
   },
   {
    "vendor": "NVIDIA",
@@ -2870,7 +2870,7 @@
    "vendor_source": "NVIDIA certification page",
    "vendor_source_url": "https://www.nvidia.com/en-us/learn/certification/",
    "checked": "2026-12-14",
-   "study_guide_url": ""
+   "study_guide_url": "https://ravikirans.com/nvidia-certified-associate-ai-power-and-cooling-study-guide/"
   },
   {
    "vendor": "NVIDIA",
