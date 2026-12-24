@@ -1,7 +1,7 @@
 {
  "title": "IT certification retirements: retiring soon and retired in the last 12 months",
  "page": "https://ravikirans.com/certification-retirements/",
- "last_updated": "2026-12-23",
+ "last_updated": "2026-12-24",
  "license": "CC BY 4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Data from ravikirans.com (https://ravikirans.com/certification-retirements/) licensed CC BY 4.0",
@@ -355,7 +355,7 @@
    "replacement_names": "Microsoft 365 Certified: Microsoft 365 and AI Services Administrator Associate",
    "replacement_note": "",
    "vendor_source_url": "https://learn.microsoft.com/en-us/credentials/support/retired-certification-exams",
-   "study_guide_url": ""
+   "study_guide_url": "https://ravikirans.com/microsoft-365-and-ai-services-administrator-associate-study-guide/"
   },
   {
    "status": "retired",
