@@ -1,5 +1,5 @@
 vendor,exam_code,exam_name,level,price_usd,note,beta_price_now,last_exam_day_if_retiring,regional_prices,vendor_source,vendor_source_url,checked,study_guide_url,last_updated
-Astronomer,,AI Orchestration Fundamentals,Foundational,150,,,,same worldwide,Astronomer certification page,https://www.astronomer.io/certification/,2026-12-14,,2026-12-24
+Astronomer,,AI Orchestration Fundamentals,Foundational,150,,,,same worldwide,Astronomer certification page,https://www.astronomer.io/certification/,2026-12-14,https://ravikirans.com/astronomer-certification-ai-orchestration-fundamentals-study-guide/,2026-12-24
 Astronomer,,Apache Airflow 3 DAG Authoring,Professional,150,,,,same worldwide,Astronomer certification page,https://www.astronomer.io/certification/,2026-12-14,https://ravikirans.com/astronomer-dag-authoring-airflow-3-study-guide/,2026-12-24
 Astronomer,,Apache Airflow 3 Fundamentals,Foundational,150,,,,same worldwide,Astronomer certification page,https://www.astronomer.io/certification/,2026-12-14,https://ravikirans.com/astronomer-certification-apache-airflow-fundamentals-study-guide/,2026-12-24
 AWS,AIB-C01,AWS Certified AI Business Strategist,Business,100,,US$50,,by region,AWS exam pricing,https://aws.amazon.com/certification/policies/before-testing/,2026-12-14,https://ravikirans.com/aws-certified-ai-business-strategist-study-guide/,2026-12-24
