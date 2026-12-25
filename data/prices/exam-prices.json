@@ -1,7 +1,7 @@
 {
  "title": "IT certification exam prices (US$)",
  "page": "https://ravikirans.com/certification-exam-prices/",
- "last_updated": "2026-12-24",
+ "last_updated": "2026-12-25",
  "license": "CC BY 4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Data from ravikirans.com (https://ravikirans.com/certification-exam-prices/) licensed CC BY 4.0",
@@ -1130,7 +1130,7 @@
    "vendor_source": "EC-Council price page",
    "vendor_source_url": "https://store.eccouncil.org/product/caipm-rps-examvoucher/",
    "checked": "2026-12-14",
-   "study_guide_url": ""
+   "study_guide_url": "https://ravikirans.com/certified-ai-program-manager-study-guide/"
   },
   {
    "vendor": "EC-Council",
@@ -1205,7 +1205,7 @@
    "vendor_source": "EC-Council price page",
    "vendor_source_url": "https://store.eccouncil.org/product/crage-rps-examvoucher/",
    "checked": "2026-12-14",
-   "study_guide_url": ""
+   "study_guide_url": "https://ravikirans.com/certified-responsible-ai-governance-ethics-study-guide/"
   },
   {
    "vendor": "EC-Council",
