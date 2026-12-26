@@ -10,7 +10,7 @@ Licence: [CC BY 4.0](LICENSE). You may copy, share and adapt the data, also comm
 
 | Folder | Files | What it is | Live page |
 |---|---|---|---|
-| `data/retirements/` | `certification-retirements.csv` / `.json` | Exams retiring soon or retired in the last 12 months: last exam day, the replacement the vendor names | [Certification retirements](https://ravikirans.com/certification-retirements/) |
+| `data/retirements/` | `certification-retirements.csv` / `.json` | Exams retiring soon or retired in the last 12 months: last exam day, the replacement the vendor names; `replacement_note` says so when the vendor only recommends the listed exam or does not call it the replacement, and when no replacement is named | [Certification retirements](https://ravikirans.com/certification-retirements/) |
 | `data/new-certifications/` | `new-certifications.csv` / `.json` | Exams launched in 2026 (new, new version, beta) and exams announced but not open yet | [New certifications 2026](https://ravikirans.com/new-certifications-2026/) |
 | `data/beta-exams/` | `beta-exams.csv` / `.json` | Beta exams you can book now: beta price, last day, how to book | [Beta certification exams](https://ravikirans.com/beta-certification-exams/) |
 | `data/prices/` | `exam-prices.csv` / `.json` | Exam price in US$ per exam, with level | [Certification exam prices](https://ravikirans.com/certification-exam-prices/) |

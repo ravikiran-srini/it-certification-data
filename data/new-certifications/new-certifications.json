@@ -1,11 +1,11 @@
 {
  "title": "New IT certifications: launched in 2026 and announced",
  "page": "https://ravikirans.com/new-certifications-2026/",
- "last_updated": "2026-12-24",
+ "last_updated": "2026-12-26",
  "license": "CC BY 4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Data from ravikirans.com (https://ravikirans.com/new-certifications-2026/) licensed CC BY 4.0",
- "row_count": 114,
+ "row_count": 116,
  "columns": [
   "status",
   "vendor",
@@ -83,6 +83,32 @@
    "ga_date": "",
    "replaces": "",
    "vendor_source_url": "https://training.linuxfoundation.org/certification/opensearch-certified-associate/",
+   "study_guide_url": ""
+  },
+  {
+   "status": "announced",
+   "vendor": "GIAC",
+   "exam_code": "GAIPT",
+   "exam_name": "GIAC AI Penetration Tester",
+   "type": "new",
+   "date": "2027-02-09",
+   "beta_date": "",
+   "ga_date": "",
+   "replaces": "",
+   "vendor_source_url": "https://www.giac.org/certifications/offensive-ai-penetration-tester-gaipt",
+   "study_guide_url": ""
+  },
+  {
+   "status": "announced",
+   "vendor": "GIAC",
+   "exam_code": "GGRCL",
+   "exam_name": "GIAC GRC Leader",
+   "type": "new",
+   "date": "2027-02-16",
+   "beta_date": "",
+   "ga_date": "",
+   "replaces": "",
+   "vendor_source_url": "https://www.giac.org/certifications/grc-leader-ggrcl",
    "study_guide_url": ""
   },
   {
