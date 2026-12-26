@@ -1,7 +1,7 @@
 {
  "title": "IT certification exam changes, 2026-12",
  "page": "https://ravikirans.com/exam-changes-log/december-2026/",
- "last_updated": "2026-12-26",
+ "last_updated": "2026-12-27",
  "license": "CC BY 4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Data from ravikirans.com (https://ravikirans.com/exam-changes-log/december-2026/) licensed CC BY 4.0",
@@ -311,7 +311,7 @@
    "vendor": "Microsoft",
    "change": "Objectives updated",
    "exam_code": "MB-500",
-   "exam_name": "Microsoft Dynamics 365: Finance and Operations Apps Developer",
+   "exam_name": "Developing Finance and Operations Apps with Dynamics 365",
    "date": "2026-12-18",
    "date_text": "",
    "status": "in force",
