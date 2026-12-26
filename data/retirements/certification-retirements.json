@@ -1,11 +1,11 @@
 {
  "title": "IT certification retirements: retiring soon and retired in the last 12 months",
  "page": "https://ravikirans.com/certification-retirements/",
- "last_updated": "2026-12-26",
+ "last_updated": "2026-12-27",
  "license": "CC BY 4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Data from ravikirans.com (https://ravikirans.com/certification-retirements/) licensed CC BY 4.0",
- "row_count": 201,
+ "row_count": 202,
  "columns": [
   "status",
   "vendor",
@@ -201,6 +201,20 @@
    "replacement_names": "",
    "replacement_note": "No replacement named by the vendor",
    "vendor_source_url": "https://learn.snowflake.com/en/certifications/snowpro-nativeapps-c02/",
+   "study_guide_url": ""
+  },
+  {
+   "status": "upcoming",
+   "vendor": "HPE",
+   "exam_code": "HPE2-B01",
+   "exam_name": "HPE Solution Certified - Data Protection",
+   "last_exam_day": "2027-02-01",
+   "last_exam_day_text": "",
+   "date_note": "",
+   "replacement_codes": "",
+   "replacement_names": "",
+   "replacement_note": "Not named yet",
+   "vendor_source_url": "https://certification-learning.hpe.com/tr/datasheet/exam/HPE2-B01",
    "study_guide_url": ""
   },
   {
