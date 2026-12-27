@@ -1,11 +1,11 @@
 {
  "title": "IT certification retirements: retiring soon and retired in the last 12 months",
  "page": "https://ravikirans.com/certification-retirements/",
- "last_updated": "2026-12-27",
+ "last_updated": "2026-12-28",
  "license": "CC BY 4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Data from ravikirans.com (https://ravikirans.com/certification-retirements/) licensed CC BY 4.0",
- "row_count": 202,
+ "row_count": 203,
  "columns": [
   "status",
   "vendor",
@@ -152,13 +152,13 @@
    "vendor": "Atlassian",
    "exam_code": "ACP-620",
    "exam_name": "Atlassian Certified Professional: Managing Jira Projects for Cloud",
-   "last_exam_day": "2027-01-07",
-   "last_exam_day_text": "Early January 2027",
-   "date_note": "Atlassian gives no exact day: take it before 8 January 2027.",
+   "last_exam_day": "2027-01",
+   "last_exam_day_text": "January 2027",
+   "date_note": "Atlassian gives the month only, no exact day.",
    "replacement_codes": "ACP-120",
    "replacement_names": "Jira Administration for Cloud",
-   "replacement_note": "",
-   "vendor_source_url": "https://community.atlassian.com/forums/discussion/3284331/certification-updates-upcoming-changes-to-the-jira-cloud-administration-exams",
+   "replacement_note": "Some ACP-620 content moves to this exam. Atlassian does not call it the replacement.",
+   "vendor_source_url": "https://community.atlassian.com/learning/certifications/managing-jira-projects-for-cloud",
    "study_guide_url": "https://ravikirans.com/atlassian-certified-professional-jira-administration-for-cloud-study-guide/"
   },
   {
@@ -244,6 +244,20 @@
    "replacement_note": "",
    "vendor_source_url": "https://learn.microsoft.com/en-us/credentials/support/retired-certification-exams",
    "study_guide_url": "https://ravikirans.com/ab-330-ai-powered-supply-chain-operations-study-guide/"
+  },
+  {
+   "status": "upcoming",
+   "vendor": "Fortinet",
+   "exam_code": "FCP FORTIGATE 7.6",
+   "exam_name": "FCP - FortiGate Administrator",
+   "last_exam_day": "2027-02-28",
+   "last_exam_day_text": "",
+   "date_note": "",
+   "replacement_codes": "",
+   "replacement_names": "",
+   "replacement_note": "Not named yet",
+   "vendor_source_url": "https://nseti-pdfs.s3.us-west-2.amazonaws.com/desc/FortiGate_7.6_Administrator_Exam_Description.pdf",
+   "study_guide_url": ""
   },
   {
    "status": "upcoming",

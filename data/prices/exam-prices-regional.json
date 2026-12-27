@@ -1,7 +1,7 @@
 {
  "title": "IT certification exam prices by region and country, in the vendor's own currency",
  "page": "https://ravikirans.com/certification-exam-prices/",
- "last_updated": "2026-12-18",
+ "last_updated": "2026-12-28",
  "license": "CC BY 4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Data from ravikirans.com (https://ravikirans.com/certification-exam-prices/) licensed CC BY 4.0",
@@ -9001,11 +9001,11 @@
    "exam_name": "SnowPro Core Certification",
    "region": "India",
    "countries": "IN",
-   "price": "",
+   "price": "140",
    "currency": "USD",
-   "note": "20% regional discount on the standard US$ price for exams delivered in India; Snowflake states the percentage, not the amount",
-   "vendor_source_url": "https://learn.snowflake.com/en/certifications/",
-   "checked": "2026-12-14"
+   "note": "",
+   "vendor_source_url": "https://learn.snowflake.com/en/faqs/certification-faqs/",
+   "checked": "2026-12-27"
   },
   {
    "vendor": "Snowflake",
@@ -9017,7 +9017,7 @@
    "currency": "USD",
    "note": "",
    "vendor_source_url": "https://learn.snowflake.com/en/certifications/",
-   "checked": "2026-12-14"
+   "checked": "2026-12-27"
   },
   {
    "vendor": "Snowflake",
@@ -9025,11 +9025,11 @@
    "exam_name": "SnowPro Advanced: Administrator",
    "region": "India",
    "countries": "IN",
-   "price": "",
+   "price": "300",
    "currency": "USD",
-   "note": "20% regional discount on the standard US$ price for exams delivered in India; Snowflake states the percentage, not the amount",
-   "vendor_source_url": "https://learn.snowflake.com/en/certifications/",
-   "checked": "2026-12-14"
+   "note": "",
+   "vendor_source_url": "https://learn.snowflake.com/en/faqs/certification-faqs/",
+   "checked": "2026-12-27"
   },
   {
    "vendor": "Snowflake",
@@ -9041,7 +9041,7 @@
    "currency": "USD",
    "note": "",
    "vendor_source_url": "https://learn.snowflake.com/en/certifications/",
-   "checked": "2026-12-14"
+   "checked": "2026-12-27"
   },
   {
    "vendor": "Snowflake",
@@ -9049,11 +9049,11 @@
    "exam_name": "SnowPro Advanced: Architect",
    "region": "India",
    "countries": "IN",
-   "price": "",
+   "price": "300",
    "currency": "USD",
-   "note": "20% regional discount on the standard US$ price for exams delivered in India; Snowflake states the percentage, not the amount",
-   "vendor_source_url": "https://learn.snowflake.com/en/certifications/",
-   "checked": "2026-12-14"
+   "note": "",
+   "vendor_source_url": "https://learn.snowflake.com/en/faqs/certification-faqs/",
+   "checked": "2026-12-27"
   },
   {
    "vendor": "Snowflake",
@@ -9065,7 +9065,7 @@
    "currency": "USD",
    "note": "",
    "vendor_source_url": "https://learn.snowflake.com/en/certifications/",
-   "checked": "2026-12-14"
+   "checked": "2026-12-27"
   },
   {
    "vendor": "Snowflake",
@@ -9073,11 +9073,11 @@
    "exam_name": "SnowPro Advanced: Architect",
    "region": "India",
    "countries": "IN",
-   "price": "",
+   "price": "300",
    "currency": "USD",
-   "note": "20% regional discount on the standard US$ price for exams delivered in India; Snowflake states the percentage, not the amount",
-   "vendor_source_url": "https://learn.snowflake.com/en/certifications/",
-   "checked": "2026-12-14"
+   "note": "",
+   "vendor_source_url": "https://learn.snowflake.com/en/faqs/certification-faqs/",
+   "checked": "2026-12-27"
   },
   {
    "vendor": "Snowflake",
@@ -9089,7 +9089,7 @@
    "currency": "USD",
    "note": "",
    "vendor_source_url": "https://learn.snowflake.com/en/certifications/",
-   "checked": "2026-12-14"
+   "checked": "2026-12-27"
   },
   {
    "vendor": "Snowflake",
@@ -9097,11 +9097,11 @@
    "exam_name": "SnowPro Advanced: Data Engineer",
    "region": "India",
    "countries": "IN",
-   "price": "",
+   "price": "300",
    "currency": "USD",
-   "note": "20% regional discount on the standard US$ price for exams delivered in India; Snowflake states the percentage, not the amount",
-   "vendor_source_url": "https://learn.snowflake.com/en/certifications/",
-   "checked": "2026-12-14"
+   "note": "",
+   "vendor_source_url": "https://learn.snowflake.com/en/faqs/certification-faqs/",
+   "checked": "2026-12-27"
   },
   {
    "vendor": "Snowflake",
@@ -9113,7 +9113,7 @@
    "currency": "USD",
    "note": "",
    "vendor_source_url": "https://learn.snowflake.com/en/certifications/",
-   "checked": "2026-12-14"
+   "checked": "2026-12-27"
   }
  ]
 }
