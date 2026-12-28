@@ -1,7 +1,7 @@
 {
  "title": "New IT certifications: launched in 2026 and announced",
  "page": "https://ravikirans.com/new-certifications-2026/",
- "last_updated": "2026-12-26",
+ "last_updated": "2026-12-29",
  "license": "CC BY 4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Data from ravikirans.com (https://ravikirans.com/new-certifications-2026/) licensed CC BY 4.0",
@@ -315,7 +315,7 @@
    "date": "2026-11-06",
    "beta_date": "",
    "ga_date": "",
-   "replaces": "FCP - FortiGate 7.6 Administrator (NSE 4 FortiOS 7.6; last delivery 2027-02-28 per exam page)",
+   "replaces": "NSE 4 - FortiOS 7.6 Administrator",
    "vendor_source_url": "https://helpdesk.training.fortinet.com/support/solutions/articles/73000659982-nse-exam-release-notices-new-and-discontinued-exams",
    "study_guide_url": ""
   },

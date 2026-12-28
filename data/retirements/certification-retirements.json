@@ -1,11 +1,11 @@
 {
  "title": "IT certification retirements: retiring soon and retired in the last 12 months",
  "page": "https://ravikirans.com/certification-retirements/",
- "last_updated": "2026-12-28",
+ "last_updated": "2026-12-29",
  "license": "CC BY 4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Data from ravikirans.com (https://ravikirans.com/certification-retirements/) licensed CC BY 4.0",
- "row_count": 203,
+ "row_count": 204,
  "columns": [
   "status",
   "vendor",
@@ -248,15 +248,15 @@
   {
    "status": "upcoming",
    "vendor": "Fortinet",
-   "exam_code": "FCP FORTIGATE 7.6",
-   "exam_name": "FCP - FortiGate Administrator",
+   "exam_code": "",
+   "exam_name": "NSE 4 - FortiOS 7.6 Administrator",
    "last_exam_day": "2027-02-28",
    "last_exam_day_text": "",
    "date_note": "",
    "replacement_codes": "",
-   "replacement_names": "",
-   "replacement_note": "Not named yet",
-   "vendor_source_url": "https://nseti-pdfs.s3.us-west-2.amazonaws.com/desc/FortiGate_7.6_Administrator_Exam_Description.pdf",
+   "replacement_names": "NSE 4 - FortiOS 8.0 Administrator",
+   "replacement_note": "",
+   "vendor_source_url": "https://training.fortinet.com/local/staticpage/view.php?page=fortios_administrator_exam",
    "study_guide_url": ""
   },
   {
@@ -2130,8 +2130,8 @@
    "last_exam_day_text": "",
    "date_note": "",
    "replacement_codes": "",
-   "replacement_names": "",
-   "replacement_note": "No replacement named by the vendor",
+   "replacement_names": "NSE 4 - FortiOS 7.6 Administrator",
+   "replacement_note": "Fortinet names no replacement. It counts FortiGate Administrator and FortiOS Administrator both as NSE 4.",
    "vendor_source_url": "https://helpdesk.training.fortinet.com/support/solutions/articles/73000659982",
    "study_guide_url": ""
   },
@@ -2861,6 +2861,20 @@
    "replacement_names": "",
    "replacement_note": "No replacement named by the vendor",
    "vendor_source_url": "https://learn.microsoft.com/en-us/credentials/support/retired-certification-exams",
+   "study_guide_url": ""
+  },
+  {
+   "status": "retired",
+   "vendor": "Fortinet",
+   "exam_code": "",
+   "exam_name": "FCP - FortiGate 7.6 Administrator",
+   "last_exam_day": "2025-12-31",
+   "last_exam_day_text": "",
+   "date_note": "",
+   "replacement_codes": "",
+   "replacement_names": "NSE 4 - FortiOS 7.6 Administrator",
+   "replacement_note": "Fortinet names no replacement. It counts FortiGate Administrator and FortiOS Administrator both as NSE 4.",
+   "vendor_source_url": "https://web.archive.org/web/20260212025934/https://helpdesk.training.fortinet.com/support/solutions/articles/73000659982-nse-exam-release-notices-new-and-discontinued-exams",
    "study_guide_url": ""
   }
  ]
