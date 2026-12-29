@@ -1,7 +1,7 @@
 {
  "title": "IT certification exam prices (US$)",
  "page": "https://ravikirans.com/certification-exam-prices/",
- "last_updated": "2026-12-26",
+ "last_updated": "2026-12-30",
  "license": "CC BY 4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Data from ravikirans.com (https://ravikirans.com/certification-exam-prices/) licensed CC BY 4.0",
@@ -800,7 +800,7 @@
    "vendor_source": "CompTIA voucher page",
    "vendor_source_url": "https://www.comptia.org/en-us/certifications/exam-vouchers/",
    "checked": "2026-12-14",
-   "study_guide_url": ""
+   "study_guide_url": "https://ravikirans.com/comptia-secot-study-guide/"
   },
   {
    "vendor": "CompTIA",
