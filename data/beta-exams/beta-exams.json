@@ -1,11 +1,11 @@
 {
  "title": "Certification beta exams open now",
  "page": "https://ravikirans.com/beta-certification-exams/",
- "last_updated": "2026-12-18",
+ "last_updated": "2026-12-30",
  "license": "CC BY 4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Data from ravikirans.com (https://ravikirans.com/beta-certification-exams/) licensed CC BY 4.0",
- "row_count": 7,
+ "row_count": 6,
  "columns": [
   "vendor",
   "exam_code",
@@ -120,25 +120,6 @@
    "vendor_source_url_2": "https://techcommunity.microsoft.com/blog/skills-hub-blog/new-github-certified-agentic-ai-business-professional/4564534",
    "checked": "2026-12-14",
    "study_guide_url": "https://ravikirans.com/github-certified-agentic-ai-business-professional-study-guide/"
-  },
-  {
-   "vendor": "Microsoft",
-   "exam_code": "AZ-401",
-   "exam_name": "Designing and Implementing Microsoft Agentic DevOps Solutions",
-   "certification": "Microsoft Certified: Agentic DevOps Engineer Expert",
-   "price_type": "full price",
-   "beta_price": "US$165",
-   "price_note": "80% off code for the first 300 ended 9 November 2026",
-   "beta_opened": "2026-10-15",
-   "beta_closes": "",
-   "beta_closes_text": "Until general availability (Microsoft: December 2026)",
-   "last_beta_day": "2026-12-31",
-   "discount_ends": "2026-11-09",
-   "how_to_book": "Book on the exam page (Pearson VUE). No discount code is open now. Not open to candidates in China, India, Pakistan or Türkiye.",
-   "vendor_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/exams/az-401/",
-   "vendor_source_url_2": "https://techcommunity.microsoft.com/blog/skills-hub-blog/new-microsoft-certified-agentic-devops-engineer-expert/4528356",
-   "checked": "2026-12-14",
-   "study_guide_url": "https://ravikirans.com/microsoft-agentic-devops-engineer-expert-study-guide/"
   },
   {
    "vendor": "Microsoft",
