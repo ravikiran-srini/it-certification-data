@@ -1,7 +1,7 @@
 {
  "title": "IT certification retirements: retiring soon and retired in the last 12 months",
  "page": "https://ravikirans.com/certification-retirements/",
- "last_updated": "2026-12-29",
+ "last_updated": "2026-12-30",
  "license": "CC BY 4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Data from ravikirans.com (https://ravikirans.com/certification-retirements/) licensed CC BY 4.0",
@@ -593,7 +593,7 @@
    "replacement_names": "MistAI-Wired, Specialist",
    "replacement_note": "",
    "vendor_source_url": "https://networking-training.hpe.com/content/user_activity_info.aspx?id=14338",
-   "study_guide_url": ""
+   "study_guide_url": "https://ravikirans.com/juniper-mist-ai-wired-specialist-study-guide/"
   },
   {
    "status": "retired",

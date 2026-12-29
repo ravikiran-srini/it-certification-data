@@ -1,7 +1,7 @@
 {
  "title": "IT certification exam changes, 2026-12",
  "page": "https://ravikirans.com/exam-changes-log/december-2026/",
- "last_updated": "2026-12-27",
+ "last_updated": "2026-12-30",
  "license": "CC BY 4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Data from ravikirans.com (https://ravikirans.com/exam-changes-log/december-2026/) licensed CC BY 4.0",
@@ -226,7 +226,7 @@
    "status": "in force",
    "what_changed": "Last day to take the exam. Replaced by JN0-461. Juniper's end-of-life date is 14 December 2026; the exam must be taken before it.",
    "vendor_source_url": "https://networking-training.hpe.com/content/user_activity_info.aspx?id=14338",
-   "study_guide_url": ""
+   "study_guide_url": "https://ravikirans.com/juniper-mist-ai-wired-specialist-study-guide/"
   },
   {
    "month": "2026-12",
@@ -239,7 +239,7 @@
    "status": "in force",
    "what_changed": "New version of JN0-460 available.",
    "vendor_source_url": "https://www.juniper.net/us/en/training/news.html",
-   "study_guide_url": ""
+   "study_guide_url": "https://ravikirans.com/juniper-mist-ai-wired-specialist-study-guide/"
   },
   {
    "month": "2026-12",

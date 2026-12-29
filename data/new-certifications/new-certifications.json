@@ -1,7 +1,7 @@
 {
  "title": "New IT certifications: launched in 2026 and announced",
  "page": "https://ravikirans.com/new-certifications-2026/",
- "last_updated": "2026-12-29",
+ "last_updated": "2026-12-30",
  "license": "CC BY 4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Data from ravikirans.com (https://ravikirans.com/new-certifications-2026/) licensed CC BY 4.0",
@@ -200,7 +200,7 @@
    "ga_date": "",
    "replaces": "JN0-460",
    "vendor_source_url": "https://www.juniper.net/us/en/training/news.html",
-   "study_guide_url": ""
+   "study_guide_url": "https://ravikirans.com/juniper-mist-ai-wired-specialist-study-guide/"
   },
   {
    "status": "launched",
@@ -1396,7 +1396,7 @@
    "ga_date": "",
    "replaces": "",
    "vendor_source_url": "https://blogs.cisco.com/learning/meeting-industry-demand-with-a-new-certification-in-ai-infrastructure",
-   "study_guide_url": ""
+   "study_guide_url": "https://ravikirans.com/cisco-certified-specialist-data-center-ai-infrastructure-study-guide/"
   },
   {
    "status": "launched",
