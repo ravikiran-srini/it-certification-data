@@ -1,7 +1,7 @@
 {
  "title": "IT certification retirements: retiring soon and retired in the last 12 months",
  "page": "https://ravikirans.com/certification-retirements/",
- "last_updated": "2026-12-30",
+ "last_updated": "2026-12-31",
  "license": "CC BY 4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Data from ravikirans.com (https://ravikirans.com/certification-retirements/) licensed CC BY 4.0",
@@ -257,7 +257,7 @@
    "replacement_names": "NSE 4 - FortiOS 8.0 Administrator",
    "replacement_note": "",
    "vendor_source_url": "https://training.fortinet.com/local/staticpage/view.php?page=fortios_administrator_exam",
-   "study_guide_url": ""
+   "study_guide_url": "https://ravikirans.com/fortinet-nse-4-fortios-8-0-administrator-study-guide/"
   },
   {
    "status": "upcoming",
