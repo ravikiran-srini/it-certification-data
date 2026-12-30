@@ -1,7 +1,7 @@
 {
  "title": "IT certification exam changes, 2026-12",
  "page": "https://ravikirans.com/exam-changes-log/december-2026/",
- "last_updated": "2026-12-30",
+ "last_updated": "2026-12-31",
  "license": "CC BY 4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Data from ravikirans.com (https://ravikirans.com/exam-changes-log/december-2026/) licensed CC BY 4.0",
@@ -148,7 +148,7 @@
    "status": "upcoming",
    "what_changed": "New certification exam announced, not open yet.",
    "vendor_source_url": "https://helpdesk.training.fortinet.com/support/solutions/articles/73000659982-nse-exam-release-notices-new-and-discontinued-exams",
-   "study_guide_url": ""
+   "study_guide_url": "https://ravikirans.com/fortinet-nse-6-fortimail-workspace-security-26-administrator-study-guide/"
   },
   {
    "month": "2026-12",
@@ -174,7 +174,7 @@
    "status": "in force",
    "what_changed": "New certification exam available.",
    "vendor_source_url": "https://www.isaca.org/about-us/newsroom/press-releases/2026/isaca-launches-new-early-career-cybersecurity-certification",
-   "study_guide_url": ""
+   "study_guide_url": "https://ravikirans.com/certified-cybersecurity-specialist-study-guide/"
   },
   {
    "month": "2026-12",
