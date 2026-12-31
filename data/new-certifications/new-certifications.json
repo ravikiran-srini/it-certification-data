@@ -1,7 +1,7 @@
 {
  "title": "New IT certifications: launched in 2026 and announced",
  "page": "https://ravikirans.com/new-certifications-2026/",
- "last_updated": "2026-12-31",
+ "last_updated": "2027-01-01",
  "license": "CC BY 4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Data from ravikirans.com (https://ravikirans.com/new-certifications-2026/) licensed CC BY 4.0",
@@ -20,45 +20,6 @@
   "study_guide_url"
  ],
  "rows": [
-  {
-   "status": "announced",
-   "vendor": "Fortinet",
-   "exam_code": "",
-   "exam_name": "NSE 6 - FortiMail Workspace Security 26 Administrator",
-   "type": "new",
-   "date": "2026-12",
-   "beta_date": "",
-   "ga_date": "",
-   "replaces": "",
-   "vendor_source_url": "https://helpdesk.training.fortinet.com/support/solutions/articles/73000659982-nse-exam-release-notices-new-and-discontinued-exams",
-   "study_guide_url": ""
-  },
-  {
-   "status": "announced",
-   "vendor": "Fortinet",
-   "exam_code": "",
-   "exam_name": "NSE 6 - FortiVoice 7.4 Administrator",
-   "type": "new",
-   "date": "2026-12",
-   "beta_date": "",
-   "ga_date": "",
-   "replaces": "",
-   "vendor_source_url": "https://helpdesk.training.fortinet.com/support/solutions/articles/73000659982-nse-exam-release-notices-new-and-discontinued-exams",
-   "study_guide_url": ""
-  },
-  {
-   "status": "announced",
-   "vendor": "Linux Foundation",
-   "exam_code": "SAIA",
-   "exam_name": "Secure AI Associate",
-   "type": "new",
-   "date": "2026-12",
-   "beta_date": "",
-   "ga_date": "",
-   "replaces": "",
-   "vendor_source_url": "https://training.linuxfoundation.org/certification/secure-ai-associate-saia/",
-   "study_guide_url": ""
-  },
   {
    "status": "announced",
    "vendor": "Snowflake",
@@ -253,6 +214,45 @@
    "replaces": "DVA-C02",
    "vendor_source_url": "https://aws.amazon.com/blogs/training-and-certification/september-2026-new-offerings/",
    "study_guide_url": "https://ravikirans.com/aws-dva-c03-study-guide/"
+  },
+  {
+   "status": "launched",
+   "vendor": "Linux Foundation",
+   "exam_code": "SAIA",
+   "exam_name": "Secure AI Associate",
+   "type": "new",
+   "date": "2026-12",
+   "beta_date": "",
+   "ga_date": "",
+   "replaces": "",
+   "vendor_source_url": "https://training.linuxfoundation.org/certification/secure-ai-associate-saia/",
+   "study_guide_url": "https://ravikirans.com/secure-ai-associate-study-guide/"
+  },
+  {
+   "status": "launched",
+   "vendor": "Fortinet",
+   "exam_code": "",
+   "exam_name": "NSE 6 - FortiMail Workspace Security 26 Administrator",
+   "type": "new",
+   "date": "2026-12",
+   "beta_date": "",
+   "ga_date": "",
+   "replaces": "",
+   "vendor_source_url": "https://helpdesk.training.fortinet.com/support/solutions/articles/73000659982-nse-exam-release-notices-new-and-discontinued-exams",
+   "study_guide_url": "https://ravikirans.com/fortinet-nse-6-fortimail-workspace-security-26-administrator-study-guide/"
+  },
+  {
+   "status": "launched",
+   "vendor": "Fortinet",
+   "exam_code": "",
+   "exam_name": "NSE 6 - FortiVoice 7.4 Administrator",
+   "type": "new",
+   "date": "2026-12",
+   "beta_date": "",
+   "ga_date": "",
+   "replaces": "",
+   "vendor_source_url": "https://helpdesk.training.fortinet.com/support/solutions/articles/73000659982-nse-exam-release-notices-new-and-discontinued-exams",
+   "study_guide_url": ""
   },
   {
    "status": "launched",

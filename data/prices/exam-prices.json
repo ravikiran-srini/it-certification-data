@@ -1,7 +1,7 @@
 {
  "title": "IT certification exam prices (US$)",
  "page": "https://ravikirans.com/certification-exam-prices/",
- "last_updated": "2026-12-31",
+ "last_updated": "2027-01-01",
  "license": "CC BY 4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Data from ravikirans.com (https://ravikirans.com/certification-exam-prices/) licensed CC BY 4.0",
@@ -210,7 +210,7 @@
    "price_usd": "300",
    "note": "",
    "beta_price_now": "",
-   "last_exam_day_if_retiring": "2026-12-31",
+   "last_exam_day_if_retiring": "",
    "regional_prices": "by region",
    "vendor_source": "AWS exam pricing",
    "vendor_source_url": "https://aws.amazon.com/certification/policies/before-testing/",

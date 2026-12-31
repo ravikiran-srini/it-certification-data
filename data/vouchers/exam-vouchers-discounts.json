@@ -1,7 +1,7 @@
 {
  "title": "Free certification exam vouchers and discounts from vendors",
  "page": "https://ravikirans.com/certification-exam-vouchers-discounts/",
- "last_updated": "2026-12-18",
+ "last_updated": "2027-01-01",
  "license": "CC BY 4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Data from ravikirans.com (https://ravikirans.com/certification-exam-vouchers-discounts/) licensed CC BY 4.0",
@@ -193,7 +193,7 @@
    "vendor": "Microsoft",
    "offer_type": "Beta discount",
    "offer": "Beta exams: 80% off for the first 300",
-   "details": "Each new Microsoft beta exam gets an 80% off code for the first 300 candidates, posted on the Microsoft Learn blog; those who use it also get 25% off a later exam. In beta now: AZ-401, AB-330 and GH-700 (GitHub), but their 80% codes ended (AZ-401 and GH-700 on 9 November 2026; AB-330 on 22 November 2026), so no discount code is open now.",
+   "details": "Each new Microsoft beta exam gets an 80% off code for the first 300 candidates, posted on the Microsoft Learn blog; those who use it also get 25% off a later exam. In beta now: AB-330, but its 80% codes ended (AB-330 on 22 November 2026), so no discount code is open now.",
    "who_can_use_it": "Candidates outside China, India, Pakistan and Türkiye",
    "audience": "Anyone",
    "ends": "",
@@ -201,7 +201,7 @@
    "vendor_source_url": "https://learn.microsoft.com/en-us/credentials/support/about-beta-exams",
    "vendor_source_url_2": "",
    "checked": "2026-12-14",
-   "study_guide_urls": "https://ravikirans.com/microsoft-agentic-devops-engineer-expert-study-guide/ https://ravikirans.com/ab-330-ai-powered-supply-chain-operations-study-guide/ https://ravikirans.com/github-certified-agentic-ai-business-professional-study-guide/"
+   "study_guide_urls": "https://ravikirans.com/ab-330-ai-powered-supply-chain-operations-study-guide/"
   }
  ]
 }

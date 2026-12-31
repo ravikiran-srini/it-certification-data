@@ -1,11 +1,11 @@
 {
  "title": "Certification beta exams open now",
  "page": "https://ravikirans.com/beta-certification-exams/",
- "last_updated": "2026-12-30",
+ "last_updated": "2027-01-01",
  "license": "CC BY 4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Data from ravikirans.com (https://ravikirans.com/beta-certification-exams/) licensed CC BY 4.0",
- "row_count": 6,
+ "row_count": 5,
  "columns": [
   "vendor",
   "exam_code",
@@ -101,25 +101,6 @@
    "vendor_source_url_2": "https://aws.amazon.com/blogs/training-and-certification/introducing-aws-certified-ai-business-strategist-built-for-the-people-who-scale-ai/",
    "checked": "2026-12-14",
    "study_guide_url": "https://ravikirans.com/aws-certified-ai-business-strategist-study-guide/"
-  },
-  {
-   "vendor": "GitHub",
-   "exam_code": "GH-700",
-   "exam_name": "Enhancing Operational Efficiency with Agentic AI",
-   "certification": "GitHub Certified: Agentic AI Business Professional",
-   "price_type": "full price",
-   "beta_price": "US$165",
-   "price_note": "80% off code for the first 300 ended 9 November 2026",
-   "beta_opened": "2026-10-20",
-   "beta_closes": "",
-   "beta_closes_text": "Until general availability (GitHub: December 2026)",
-   "last_beta_day": "2026-12-31",
-   "discount_ends": "2026-11-09",
-   "how_to_book": "Book on the certification page on Microsoft Learn (Pearson VUE). No discount code is open now. Not open to candidates in China, India, Pakistan or Türkiye.",
-   "vendor_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/agentic-ai-business-professional/",
-   "vendor_source_url_2": "https://techcommunity.microsoft.com/blog/skills-hub-blog/new-github-certified-agentic-ai-business-professional/4564534",
-   "checked": "2026-12-14",
-   "study_guide_url": "https://ravikirans.com/github-certified-agentic-ai-business-professional-study-guide/"
   },
   {
    "vendor": "Microsoft",

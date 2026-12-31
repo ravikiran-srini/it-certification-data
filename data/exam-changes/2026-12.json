@@ -1,7 +1,7 @@
 {
  "title": "IT certification exam changes, 2026-12",
  "page": "https://ravikirans.com/exam-changes-log/december-2026/",
- "last_updated": "2026-12-31",
+ "last_updated": "2027-01-01",
  "license": "CC BY 4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Data from ravikirans.com (https://ravikirans.com/exam-changes-log/december-2026/) licensed CC BY 4.0",
@@ -80,7 +80,7 @@
    "exam_name": "AWS Certified Advanced Networking – Specialty",
    "date": "2026-12-31",
    "date_text": "",
-   "status": "upcoming",
+   "status": "in force",
    "what_changed": "Last day to take the exam.",
    "vendor_source_url": "https://aws.amazon.com/certification/certified-advanced-networking-specialty/",
    "study_guide_url": ""
@@ -140,26 +140,26 @@
   {
    "month": "2026-12",
    "vendor": "Fortinet",
-   "change": "Announced",
+   "change": "Launched",
    "exam_code": "",
    "exam_name": "NSE 6 - FortiMail Workspace Security 26 Administrator",
    "date": "2026-12",
    "date_text": "",
-   "status": "upcoming",
-   "what_changed": "New certification exam announced, not open yet.",
+   "status": "in force",
+   "what_changed": "New certification exam available.",
    "vendor_source_url": "https://helpdesk.training.fortinet.com/support/solutions/articles/73000659982-nse-exam-release-notices-new-and-discontinued-exams",
    "study_guide_url": "https://ravikirans.com/fortinet-nse-6-fortimail-workspace-security-26-administrator-study-guide/"
   },
   {
    "month": "2026-12",
    "vendor": "Fortinet",
-   "change": "Announced",
+   "change": "Launched",
    "exam_code": "",
    "exam_name": "NSE 6 - FortiVoice 7.4 Administrator",
    "date": "2026-12",
    "date_text": "",
-   "status": "upcoming",
-   "what_changed": "New certification exam announced, not open yet.",
+   "status": "in force",
+   "what_changed": "New certification exam available.",
    "vendor_source_url": "https://helpdesk.training.fortinet.com/support/solutions/articles/73000659982-nse-exam-release-notices-new-and-discontinued-exams",
    "study_guide_url": ""
   },
@@ -184,7 +184,7 @@
    "exam_name": "ISTQB Certified Tester Model-Based Tester",
    "date": "2026-12-31",
    "date_text": "",
-   "status": "upcoming",
+   "status": "in force",
    "what_changed": "Last day to take the exam.",
    "vendor_source_url": "https://istqb.org/certifications/certified-tester-model-based-tester-ct-mbt/",
    "study_guide_url": ""
@@ -197,7 +197,7 @@
    "exam_name": "ISTQB Certified Tester Agile Test Leadership at Scale",
    "date": "2026-12-31",
    "date_text": "",
-   "status": "upcoming",
+   "status": "in force",
    "what_changed": "Last day to take the exam.",
    "vendor_source_url": "https://istqb.org/certifications/certified-tester-agile-test-leadership-at-scale-ct-atlas/",
    "study_guide_url": ""
@@ -210,7 +210,7 @@
    "exam_name": "ISTQB Certified Tester Gambling Industry Tester",
    "date": "2026-12-31",
    "date_text": "",
-   "status": "upcoming",
+   "status": "in force",
    "what_changed": "Last day to take the exam.",
    "vendor_source_url": "https://istqb.org/certifications/certified-tester-gambling-industry-tester-ct-gt/",
    "study_guide_url": ""
@@ -244,12 +244,12 @@
   {
    "month": "2026-12",
    "vendor": "Linux Foundation",
-   "change": "Announced",
+   "change": "Launched",
    "exam_code": "SAIA",
    "exam_name": "Secure AI Associate",
    "date": "2026-12",
    "date_text": "",
-   "status": "upcoming",
+   "status": "in force",
    "what_changed": "Exam can be scheduled from the end of December 2026 (on sale since 24 November 2026).",
    "vendor_source_url": "https://training.linuxfoundation.org/certification/secure-ai-associate-saia/",
    "study_guide_url": "https://ravikirans.com/secure-ai-associate-study-guide/"
@@ -353,7 +353,7 @@
    "exam_name": "PRINCE2 Agile (Version 1) Foundation",
    "date": "2026-12-31",
    "date_text": "",
-   "status": "upcoming",
+   "status": "in force",
    "what_changed": "Last day to take the exam. Last day to buy exam vouchers: 30 June 2026. Dates apply to all languages.",
    "vendor_source_url": "https://www.peoplecert.org/news-and-announcements/2025/important-update-ppm-certifications-retirement-2025",
    "study_guide_url": ""
@@ -366,7 +366,7 @@
    "exam_name": "PRINCE2 Agile (Version 1) Practitioner",
    "date": "2026-12-31",
    "date_text": "",
-   "status": "upcoming",
+   "status": "in force",
    "what_changed": "Last day to take the exam. Last day to buy exam vouchers: 30 June 2026. Dates apply to all languages.",
    "vendor_source_url": "https://www.peoplecert.org/news-and-announcements/2025/important-update-ppm-certifications-retirement-2025",
    "study_guide_url": ""
@@ -392,7 +392,7 @@
    "exam_name": "ServiceNow Certified Implementation Specialist – Service Provider",
    "date": "2026-12-31",
    "date_text": "",
-   "status": "upcoming",
+   "status": "in force",
    "what_changed": "Last day to test. The certification itself retires on 31 March 2027.",
    "vendor_source_url": "https://learning.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0011569",
    "study_guide_url": ""
