@@ -1,11 +1,11 @@
 {
  "title": "IT certification exam prices by region and country, in the vendor's own currency",
  "page": "https://ravikirans.com/certification-exam-prices/",
- "last_updated": "2026-12-28",
+ "last_updated": "2027-01-01",
  "license": "CC BY 4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Data from ravikirans.com (https://ravikirans.com/certification-exam-prices/) licensed CC BY 4.0",
- "row_count": 758,
+ "row_count": 747,
  "columns": [
   "vendor",
   "exam_code",
@@ -767,90 +767,6 @@
    "vendor": "AWS",
    "exam_code": "AIP-C01",
    "exam_name": "AWS Certified Generative AI Developer – Professional",
-   "region": "China",
-   "countries": "CN",
-   "price": "2113",
-   "currency": "CNY",
-   "note": "Applicable taxes may apply",
-   "vendor_source_url": "https://aws.amazon.com/certification/policies/before-testing/",
-   "checked": "2026-12-14"
-  },
-  {
-   "vendor": "AWS",
-   "exam_code": "ANS-C01",
-   "exam_name": "AWS Certified Advanced Networking – Specialty",
-   "region": "India (voucher store only)",
-   "countries": "IN",
-   "price": "25659",
-   "currency": "INR",
-   "note": "Applicable taxes may apply",
-   "vendor_source_url": "https://aws.amazon.com/certification/policies/before-testing/",
-   "checked": "2026-12-14"
-  },
-  {
-   "vendor": "AWS",
-   "exam_code": "ANS-C01",
-   "exam_name": "AWS Certified Advanced Networking – Specialty",
-   "region": "All other countries (US$)",
-   "countries": "",
-   "price": "300",
-   "currency": "USD",
-   "note": "Applicable taxes may apply",
-   "vendor_source_url": "https://aws.amazon.com/certification/policies/before-testing/",
-   "checked": "2026-12-14"
-  },
-  {
-   "vendor": "AWS",
-   "exam_code": "ANS-C01",
-   "exam_name": "AWS Certified Advanced Networking – Specialty",
-   "region": "Euro countries",
-   "countries": "",
-   "price": "256",
-   "currency": "EUR",
-   "note": "Applicable taxes may apply",
-   "vendor_source_url": "https://aws.amazon.com/certification/policies/before-testing/",
-   "checked": "2026-12-14"
-  },
-  {
-   "vendor": "AWS",
-   "exam_code": "ANS-C01",
-   "exam_name": "AWS Certified Advanced Networking – Specialty",
-   "region": "Australia",
-   "countries": "AU",
-   "price": "449",
-   "currency": "AUD",
-   "note": "Applicable taxes may apply",
-   "vendor_source_url": "https://aws.amazon.com/certification/policies/before-testing/",
-   "checked": "2026-12-14"
-  },
-  {
-   "vendor": "AWS",
-   "exam_code": "ANS-C01",
-   "exam_name": "AWS Certified Advanced Networking – Specialty",
-   "region": "Japan",
-   "countries": "JP",
-   "price": "40000",
-   "currency": "JPY",
-   "note": "Applicable taxes may apply",
-   "vendor_source_url": "https://aws.amazon.com/certification/policies/before-testing/",
-   "checked": "2026-12-14"
-  },
-  {
-   "vendor": "AWS",
-   "exam_code": "ANS-C01",
-   "exam_name": "AWS Certified Advanced Networking – Specialty",
-   "region": "South Korea",
-   "countries": "KR",
-   "price": "394575",
-   "currency": "KRW",
-   "note": "Applicable taxes may apply",
-   "vendor_source_url": "https://aws.amazon.com/certification/policies/before-testing/",
-   "checked": "2026-12-14"
-  },
-  {
-   "vendor": "AWS",
-   "exam_code": "ANS-C01",
-   "exam_name": "AWS Certified Advanced Networking – Specialty",
    "region": "China",
    "countries": "CN",
    "price": "2113",
@@ -5974,7 +5890,7 @@
   {
    "vendor": "Microsoft",
    "exam_code": "MB-500",
-   "exam_name": "Microsoft Dynamics 365: Finance and Operations Apps Developer",
+   "exam_name": "Developing Finance and Operations Apps with Dynamics 365",
    "region": "India",
    "countries": "IN",
    "price": "4865",
@@ -5986,7 +5902,7 @@
   {
    "vendor": "Microsoft",
    "exam_code": "MB-500",
-   "exam_name": "Microsoft Dynamics 365: Finance and Operations Apps Developer",
+   "exam_name": "Developing Finance and Operations Apps with Dynamics 365",
    "region": "United States and small island countries and territories",
    "countries": "BM BV FM GS GU KY MH NC NF NR NU PF PN PW SX TC TO TV US VC VG VI VU WF",
    "price": "165",
@@ -5998,7 +5914,7 @@
   {
    "vendor": "Microsoft",
    "exam_code": "MB-500",
-   "exam_name": "Microsoft Dynamics 365: Finance and Operations Apps Developer",
+   "exam_name": "Developing Finance and Operations Apps with Dynamics 365",
    "region": "China, Russia and most of Africa, the Middle East, Asia and the Balkans",
    "countries": "AE AF AI AL AM AO AQ AZ BA BD BF BH BI BJ BL BN BQ BW BY CC CD CF CG CI CK CM CN CV CX DJ DZ EG ER ET FJ FK GA GE GF GH GM GN GW HM ID IL IO IQ JO KE KG KH KI KM KW KZ LB LR LY MA MD ME MG MK ML MN MR MS MU MV MW MY MZ NA NE NG OM PH PS QA RE RS RU RW SA SC SH SL SN SO SS TD TF TG TH TJ TK TL TM TN TR TW TZ UG UM UZ VN YE YT ZM ZW",
    "price": "83",
@@ -6010,7 +5926,7 @@
   {
    "vendor": "Microsoft",
    "exam_code": "MB-500",
-   "exam_name": "Microsoft Dynamics 365: Finance and Operations Apps Developer",
+   "exam_name": "Developing Finance and Operations Apps with Dynamics 365",
    "region": "Most of Latin America, South Korea, Poland, Czechia, Hungary, Romania and others",
    "countries": "AR AS BG BO BR BZ CL CO CR CZ DO EC GD GT GY HN HR HT HU JM KR MO MX NI PA PE PL PY RO SR SV TT UY VE WS",
    "price": "99",
@@ -6022,7 +5938,7 @@
   {
    "vendor": "Microsoft",
    "exam_code": "MB-500",
-   "exam_name": "Microsoft Dynamics 365: Finance and Operations Apps Developer",
+   "exam_name": "Developing Finance and Operations Apps with Dynamics 365",
    "region": "Germany, France, Italy, Spain, Netherlands and 11 other euro-priced countries",
    "countries": "AD AT BE DE ES FI FR IE IT LI LU MC NL PT SM VA",
    "price": "126",
@@ -6034,7 +5950,7 @@
   {
    "vendor": "Microsoft",
    "exam_code": "MB-500",
-   "exam_name": "Microsoft Dynamics 365: Finance and Operations Apps Developer",
+   "exam_name": "Developing Finance and Operations Apps with Dynamics 365",
    "region": "Singapore, Hong Kong and mostly Caribbean islands",
    "countries": "AG AW BB BS CW GP HK KN LC MF MP MQ PG PM PR SG",
    "price": "115",
@@ -6046,7 +5962,7 @@
   {
    "vendor": "Microsoft",
    "exam_code": "MB-500",
-   "exam_name": "Microsoft Dynamics 365: Finance and Operations Apps Developer",
+   "exam_name": "Developing Finance and Operations Apps with Dynamics 365",
    "region": "South Africa, Pakistan, Sri Lanka, Ukraine, Nepal and others",
    "countries": "BT DM GQ LA LK LS MM NP PK ST SZ UA ZA",
    "price": "58",
@@ -6058,7 +5974,7 @@
   {
    "vendor": "Microsoft",
    "exam_code": "MB-500",
-   "exam_name": "Microsoft Dynamics 365: Finance and Operations Apps Developer",
+   "exam_name": "Developing Finance and Operations Apps with Dynamics 365",
    "region": "Australia, Canada, New Zealand, Denmark, Iceland, Norway, Sweden and nearby territories",
    "countries": "AU AX CA DK FO GL IS NO NZ SB SE SJ",
    "price": "140",
@@ -6070,7 +5986,7 @@
   {
    "vendor": "Microsoft",
    "exam_code": "MB-500",
-   "exam_name": "Microsoft Dynamics 365: Finance and Operations Apps Developer",
+   "exam_name": "Developing Finance and Operations Apps with Dynamics 365",
    "region": "Greece, Cyprus, Malta, Slovakia, Slovenia and the Baltic states",
    "countries": "CY EE GR LT LV MT SI SK",
    "price": "89",
@@ -6082,7 +5998,7 @@
   {
    "vendor": "Microsoft",
    "exam_code": "MB-500",
-   "exam_name": "Microsoft Dynamics 365: Finance and Operations Apps Developer",
+   "exam_name": "Developing Finance and Operations Apps with Dynamics 365",
    "region": "United Kingdom, Jersey, Guernsey, Isle of Man and Gibraltar",
    "countries": "GB GG GI IM JE",
    "price": "106",
@@ -6094,7 +6010,7 @@
   {
    "vendor": "Microsoft",
    "exam_code": "MB-500",
-   "exam_name": "Microsoft Dynamics 365: Finance and Operations Apps Developer",
+   "exam_name": "Developing Finance and Operations Apps with Dynamics 365",
    "region": "Japan",
    "countries": "JP",
    "price": "20300",
@@ -6106,7 +6022,7 @@
   {
    "vendor": "Microsoft",
    "exam_code": "MB-500",
-   "exam_name": "Microsoft Dynamics 365: Finance and Operations Apps Developer",
+   "exam_name": "Developing Finance and Operations Apps with Dynamics 365",
    "region": "Switzerland",
    "countries": "CH",
    "price": "119",
@@ -7822,30 +7738,6 @@
   {
    "vendor": "Salesforce",
    "exam_code": "",
-   "exam_name": "Salesforce Certified Public Sector Solutions Consultant",
-   "region": "All countries except Japan",
-   "countries": "",
-   "price": "150",
-   "currency": "USD",
-   "note": "plus applicable taxes as required per local law; limited pricing until 27 Apr 2027",
-   "vendor_source_url": "https://trailheadacademy.salesforce.com/certificate/exam-public-sector-solutions-consultant---PubSec-Con-201",
-   "checked": "2026-12-14"
-  },
-  {
-   "vendor": "Salesforce",
-   "exam_code": "",
-   "exam_name": "Salesforce Certified Public Sector Solutions Consultant",
-   "region": "Japan",
-   "countries": "JP",
-   "price": "20000",
-   "currency": "JPY",
-   "note": "plus applicable taxes as required per local law; limited pricing until 27 Apr 2027",
-   "vendor_source_url": "https://trailheadacademy.salesforce.com/certificate/exam-public-sector-solutions-consultant---PubSec-Con-201",
-   "checked": "2026-12-14"
-  },
-  {
-   "vendor": "Salesforce",
-   "exam_code": "",
    "exam_name": "Salesforce Certified Agentforce Field Service and Operations Consultant",
    "region": "All countries except Japan",
    "countries": "",
@@ -8729,30 +8621,6 @@
    "currency": "JPY",
    "note": "plus applicable taxes as required per local law",
    "vendor_source_url": "https://help.salesforce.com/s/articleView?id=005298945&type=1",
-   "checked": "2026-12-14"
-  },
-  {
-   "vendor": "Salesforce",
-   "exam_code": "",
-   "exam_name": "Salesforce Certified B2B Solution Architect",
-   "region": "All countries except Japan",
-   "countries": "",
-   "price": "400",
-   "currency": "USD",
-   "note": "plus applicable taxes as required per local law",
-   "vendor_source_url": "https://help.salesforce.com/s/articleView?id=005298957&type=1",
-   "checked": "2026-12-14"
-  },
-  {
-   "vendor": "Salesforce",
-   "exam_code": "",
-   "exam_name": "Salesforce Certified B2B Solution Architect",
-   "region": "Japan",
-   "countries": "JP",
-   "price": "60000",
-   "currency": "JPY",
-   "note": "plus applicable taxes as required per local law",
-   "vendor_source_url": "https://help.salesforce.com/s/articleView?id=005298957&type=1",
    "checked": "2026-12-14"
   },
   {

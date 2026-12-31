@@ -5,7 +5,7 @@
  "license": "CC BY 4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Data from ravikirans.com (https://ravikirans.com/certification-exam-prices/) licensed CC BY 4.0",
- "row_count": 344,
+ "row_count": 339,
  "columns": [
   "vendor",
   "exam_code",
@@ -34,7 +34,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "Astronomer certification page",
    "vendor_source_url": "https://www.astronomer.io/certification/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/astronomer-certification-ai-orchestration-fundamentals-study-guide/"
   },
   {
@@ -49,23 +49,8 @@
    "regional_prices": "same worldwide",
    "vendor_source": "Astronomer certification page",
    "vendor_source_url": "https://www.astronomer.io/certification/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/astronomer-dag-authoring-airflow-3-study-guide/"
-  },
-  {
-   "vendor": "Astronomer",
-   "exam_code": "",
-   "exam_name": "Apache Airflow 3 Fundamentals",
-   "level": "Foundational",
-   "price_usd": "150",
-   "note": "",
-   "beta_price_now": "",
-   "last_exam_day_if_retiring": "",
-   "regional_prices": "same worldwide",
-   "vendor_source": "Astronomer certification page",
-   "vendor_source_url": "https://www.astronomer.io/certification/",
-   "checked": "2026-12-14",
-   "study_guide_url": "https://ravikirans.com/astronomer-certification-apache-airflow-fundamentals-study-guide/"
   },
   {
    "vendor": "AWS",
@@ -79,7 +64,7 @@
    "regional_prices": "by region",
    "vendor_source": "AWS exam pricing",
    "vendor_source_url": "https://aws.amazon.com/certification/policies/before-testing/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/aws-certified-ai-business-strategist-study-guide/"
   },
   {
@@ -94,7 +79,7 @@
    "regional_prices": "by region",
    "vendor_source": "AWS exam pricing",
    "vendor_source_url": "https://aws.amazon.com/certification/policies/before-testing/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/aif-c01-ai-practitioner/"
   },
   {
@@ -109,7 +94,7 @@
    "regional_prices": "by region",
    "vendor_source": "AWS exam pricing",
    "vendor_source_url": "https://aws.amazon.com/certification/policies/before-testing/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/clf-c02-cloud-practitioner/"
   },
   {
@@ -124,7 +109,7 @@
    "regional_prices": "by region",
    "vendor_source": "AWS exam pricing",
    "vendor_source_url": "https://aws.amazon.com/certification/policies/before-testing/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/dea-c01-data-engineer-associate/"
   },
   {
@@ -139,7 +124,7 @@
    "regional_prices": "by region",
    "vendor_source": "AWS exam pricing",
    "vendor_source_url": "https://aws.amazon.com/certification/policies/before-testing/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/aws-dva-c03-study-guide/"
   },
   {
@@ -154,7 +139,7 @@
    "regional_prices": "by region",
    "vendor_source": "AWS exam pricing",
    "vendor_source_url": "https://aws.amazon.com/certification/policies/before-testing/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/aws-certified-machine-learning-engineer-associate-mla-c02-study-guide/"
   },
   {
@@ -169,7 +154,7 @@
    "regional_prices": "by region",
    "vendor_source": "AWS exam pricing",
    "vendor_source_url": "https://aws.amazon.com/certification/policies/before-testing/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/aws-certified-solutions-architect-associate-study-guide/"
   },
   {
@@ -184,7 +169,7 @@
    "regional_prices": "by region",
    "vendor_source": "AWS exam pricing",
    "vendor_source_url": "https://aws.amazon.com/certification/policies/before-testing/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/soa-c03-cloudops-engineer/"
   },
   {
@@ -199,23 +184,8 @@
    "regional_prices": "by region",
    "vendor_source": "AWS exam pricing",
    "vendor_source_url": "https://aws.amazon.com/certification/policies/before-testing/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/aip-c01-generative-ai-developer/"
-  },
-  {
-   "vendor": "AWS",
-   "exam_code": "ANS-C01",
-   "exam_name": "AWS Certified Advanced Networking – Specialty",
-   "level": "Specialty",
-   "price_usd": "300",
-   "note": "",
-   "beta_price_now": "",
-   "last_exam_day_if_retiring": "",
-   "regional_prices": "by region",
-   "vendor_source": "AWS exam pricing",
-   "vendor_source_url": "https://aws.amazon.com/certification/policies/before-testing/",
-   "checked": "2026-12-14",
-   "study_guide_url": "https://ravikirans.com/aws-ans-c01-study-guide-advanced-networking-specialty/"
   },
   {
    "vendor": "AWS",
@@ -229,7 +199,7 @@
    "regional_prices": "by region",
    "vendor_source": "AWS exam pricing",
    "vendor_source_url": "https://aws.amazon.com/certification/policies/before-testing/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/aws-dop-c02-study-guide/"
   },
   {
@@ -244,7 +214,7 @@
    "regional_prices": "by region",
    "vendor_source": "AWS exam pricing",
    "vendor_source_url": "https://aws.amazon.com/certification/policies/before-testing/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/aws-sap-c03-study-guide/"
   },
   {
@@ -259,7 +229,7 @@
    "regional_prices": "by region",
    "vendor_source": "AWS exam pricing",
    "vendor_source_url": "https://aws.amazon.com/certification/policies/before-testing/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/scs-c03-security-specialty/"
   },
   {
@@ -334,7 +304,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "Linux Foundation exam page",
    "vendor_source_url": "https://training.linuxfoundation.org/certification/certified-argo-project-associate-capa/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/capa-certified-argo-project-associate-study-guide/"
   },
   {
@@ -349,7 +319,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "Linux Foundation exam page",
    "vendor_source_url": "https://training.linuxfoundation.org/certification/certified-backstage-associate-cba/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/cba-certified-backstage-associate-study-guide/"
   },
   {
@@ -364,7 +334,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "Linux Foundation exam page",
    "vendor_source_url": "https://training.linuxfoundation.org/certification/cilium-certified-associate-cca/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/cca-cilium-certified-associate-exam-study-guide/"
   },
   {
@@ -379,7 +349,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "Linux Foundation exam page",
    "vendor_source_url": "https://training.linuxfoundation.org/certification/certified-gitops-associate-cgoa/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/cgoa-certified-gitops-associate-study-guide/"
   },
   {
@@ -394,7 +364,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "Linux Foundation exam page",
    "vendor_source_url": "https://training.linuxfoundation.org/certification/certified-cloud-native-platform-engineering-associate-cnpa/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/cnpa-certified-cloud-native-platform-engineering-associate-study-guide/"
   },
   {
@@ -409,7 +379,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "Linux Foundation exam page",
    "vendor_source_url": "https://training.linuxfoundation.org/certification/istio-certified-associate-ica/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/istio-ica-certified-associate-study-guide/"
   },
   {
@@ -424,7 +394,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "Linux Foundation exam page",
    "vendor_source_url": "https://training.linuxfoundation.org/certification/kyverno-certified-associate-kca/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/kca-kyverno-certified-associate-study-guide/"
   },
   {
@@ -439,7 +409,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "Linux Foundation exam page",
    "vendor_source_url": "https://training.linuxfoundation.org/certification/kubernetes-cloud-native-associate/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/kcna-kubernetes-certification-exam-study-guide/"
   },
   {
@@ -454,7 +424,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "Linux Foundation exam page",
    "vendor_source_url": "https://training.linuxfoundation.org/certification/kubernetes-and-cloud-native-security-associate-kcsa/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/kcsa-kubernetes-exam-study-guide/"
   },
   {
@@ -469,7 +439,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "Linux Foundation exam page",
    "vendor_source_url": "https://training.linuxfoundation.org/certification/opentelemetry-certified-associate-otca/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/otca-opentelemetry-certified-associate-study-guide/"
   },
   {
@@ -484,7 +454,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "Linux Foundation exam page",
    "vendor_source_url": "https://training.linuxfoundation.org/certification/prometheus-certified-associate/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/prometheus-certified-associate-pca-study-guide/"
   },
   {
@@ -499,7 +469,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "Linux Foundation exam page",
    "vendor_source_url": "https://training.linuxfoundation.org/certification/certified-kubernetes-administrator-cka/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/cka-kubernetes-exam-study-guide/"
   },
   {
@@ -514,7 +484,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "Linux Foundation exam page",
    "vendor_source_url": "https://training.linuxfoundation.org/certification/certified-kubernetes-application-developer-ckad/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/ckad-kubernetes-exam-preparation-guide/"
   },
   {
@@ -529,7 +499,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "Linux Foundation exam page",
    "vendor_source_url": "https://training.linuxfoundation.org/certification/certified-kubernetes-network-engineer-ckne/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/certified-kubernetes-network-engineer-ckne-study-guide/"
   },
   {
@@ -544,7 +514,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "Linux Foundation exam page",
    "vendor_source_url": "https://training.linuxfoundation.org/certification/certified-kubernetes-security-specialist/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/cks-kubernetes-security-exam-study-guide/"
   },
   {
@@ -559,7 +529,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "Linux Foundation exam page",
    "vendor_source_url": "https://training.linuxfoundation.org/certification/certified-cloud-native-platform-engineer-cnpe/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/cnpe-cloud-native-platform-engineer-study-guide/"
   },
   {
@@ -744,21 +714,6 @@
   },
   {
    "vendor": "CompTIA",
-   "exam_code": "CS0-003",
-   "exam_name": "CompTIA CySA+ (V3)",
-   "level": "Intermediate",
-   "price_usd": "439",
-   "note": "",
-   "beta_price_now": "",
-   "last_exam_day_if_retiring": "",
-   "regional_prices": "",
-   "vendor_source": "CompTIA voucher page",
-   "vendor_source_url": "https://www.comptia.org/en-us/certifications/exam-vouchers/",
-   "checked": "2026-12-14",
-   "study_guide_url": "https://ravikirans.com/comptia-cysa-plus-cs0-003-study-guide/"
-  },
-  {
-   "vendor": "CompTIA",
    "exam_code": "CS0-004",
    "exam_name": "CompTIA CySA+ (V4)",
    "level": "Intermediate",
@@ -889,7 +844,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "Databricks certification page",
    "vendor_source_url": "https://www.databricks.com/learn/training/certification",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/databricks-associate-developer-apache-spark-study-guide/"
   },
   {
@@ -904,7 +859,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "Databricks certification page",
    "vendor_source_url": "https://www.databricks.com/learn/training/certification",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/databricks-certified-context-engineer-associate-study-guide/"
   },
   {
@@ -919,7 +874,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "Databricks certification page",
    "vendor_source_url": "https://www.databricks.com/learn/training/certification",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/databricks-data-analyst-associate-study-guide/"
   },
   {
@@ -934,7 +889,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "Databricks certification page",
    "vendor_source_url": "https://www.databricks.com/learn/training/certification",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/databricks-data-engineer-associate-study-guide/"
   },
   {
@@ -949,7 +904,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "Databricks certification page",
    "vendor_source_url": "https://www.databricks.com/learn/training/certification",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/databricks-data-engineer-professional-study-guide/"
   },
   {
@@ -964,7 +919,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "Databricks certification page",
    "vendor_source_url": "https://www.databricks.com/learn/training/certification",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/databricks-certified-generative-ai-engineer-associate-study-guide/"
   },
   {
@@ -979,7 +934,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "Databricks certification page",
    "vendor_source_url": "https://www.databricks.com/learn/training/certification",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/databricks-certified-machine-learning-associate-study-guide/"
   },
   {
@@ -994,7 +949,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "Databricks certification page",
    "vendor_source_url": "https://www.databricks.com/learn/training/certification",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/databricks-certified-machine-learning-professional-study-guide/"
   },
   {
@@ -1009,7 +964,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "Datadog certification FAQ",
    "vendor_source_url": "https://www.datadoghq.com/certification/overview/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/datadog-apm-distributed-tracing-fundamentals-study-guide/"
   },
   {
@@ -1024,7 +979,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "Datadog certification FAQ",
    "vendor_source_url": "https://www.datadoghq.com/certification/overview/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/datadog-database-monitoring-fundamentals-study-guide/"
   },
   {
@@ -1039,7 +994,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "Datadog certification FAQ",
    "vendor_source_url": "https://www.datadoghq.com/certification/overview/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/datadog-cloud-siem-for-aws-fundamentals-study-guide/"
   },
   {
@@ -1054,7 +1009,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "Datadog certification FAQ",
    "vendor_source_url": "https://www.datadoghq.com/certification/overview/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/datadog-fundamentals-study-guide/"
   },
   {
@@ -1069,7 +1024,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "Datadog certification FAQ",
    "vendor_source_url": "https://www.datadoghq.com/certification/overview/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/datadog-log-management-fundamentals-study-guide/"
   },
   {
@@ -1084,7 +1039,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "Mirantis DCA exam page",
    "vendor_source_url": "https://training.mirantis.com/certification/dca-certification-exam/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/docker-certified-associate-study-guide/"
   },
   {
@@ -1429,7 +1384,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "Google exam page",
    "vendor_source_url": "https://cloud.google.com/learn/certification/cloud-digital-leader",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/gcp-cloud-digital-leader-exam-guide/"
   },
   {
@@ -1444,7 +1399,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "Google exam page",
    "vendor_source_url": "https://cloud.google.com/learn/certification/generative-ai-leader",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/google-generative-ai-leader-study-guide/"
   },
   {
@@ -1459,7 +1414,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "Google exam page",
    "vendor_source_url": "https://cloud.google.com/learn/certification/cloud-engineer",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/gcp-associate-cloud-engineer-exam-study-guide/"
   },
   {
@@ -1474,7 +1429,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "Google exam page",
    "vendor_source_url": "https://cloud.google.com/learn/certification/data-practitioner",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": ""
   },
   {
@@ -1489,7 +1444,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "Google exam page",
    "vendor_source_url": "https://cloud.google.com/learn/certification/associate-google-workspace-administrator",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/google-workspace-administrator-study-guide/"
   },
   {
@@ -1504,7 +1459,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "Google exam page",
    "vendor_source_url": "https://cloud.google.com/learn/certification/agentic-architect",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/professional-agentic-architect-study-guide/"
   },
   {
@@ -1519,7 +1474,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "Google exam page",
    "vendor_source_url": "https://cloud.google.com/learn/certification/cloud-architect",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/gcp-professional-cloud-architect-study-guide/"
   },
   {
@@ -1534,7 +1489,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "Google exam page",
    "vendor_source_url": "https://cloud.google.com/learn/certification/cloud-database-engineer",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": ""
   },
   {
@@ -1549,7 +1504,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "Google exam page",
    "vendor_source_url": "https://cloud.google.com/learn/certification/cloud-devops-engineer",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/google-professional-cloud-devops-engineer-study-guide/"
   },
   {
@@ -1564,7 +1519,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "Google exam page",
    "vendor_source_url": "https://cloud.google.com/learn/certification/cloud-developer",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/gcp-professional-cloud-developer-study-guide/"
   },
   {
@@ -1579,7 +1534,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "Google exam page",
    "vendor_source_url": "https://cloud.google.com/learn/certification/cloud-security-engineer",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/gcp-cloud-security-engineer-study-guide/"
   },
   {
@@ -1594,7 +1549,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "Google exam page",
    "vendor_source_url": "https://cloud.google.com/learn/certification/data-engineer",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/gcp-professional-data-engineer-exam-study-guide/"
   },
   {
@@ -1609,7 +1564,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "Google exam page",
    "vendor_source_url": "https://cloud.google.com/learn/certification/machine-learning-engineer",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/google-cloud-professional-machine-learning-engineer-study-guide/"
   },
   {
@@ -1624,7 +1579,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "Google exam page",
    "vendor_source_url": "https://cloud.google.com/learn/certification/cloud-network-engineer",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/google-cloud-professional-cloud-network-engineer-study-guide/"
   },
   {
@@ -1639,7 +1594,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "Google exam page",
    "vendor_source_url": "https://cloud.google.com/learn/certification/security-operations-engineer",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/google-cloud-professional-security-operations-engineer-study-guide/"
   },
   {
@@ -1654,7 +1609,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "HashiCorp exam page",
    "vendor_source_url": "https://developer.hashicorp.com/certifications/terraform-associate",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/hashicorp-certified-terraform-associate-004-study-guide/"
   },
   {
@@ -1669,7 +1624,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "HashiCorp exam page",
    "vendor_source_url": "https://developer.hashicorp.com/certifications/vault-associate",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": ""
   },
   {
@@ -1684,7 +1639,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "HashiCorp exam page",
    "vendor_source_url": "https://developer.hashicorp.com/certifications/terraform-infrastructure-engineer-professional",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/terraform-infrastructure-engineer-professional-study-guide/"
   },
   {
@@ -1699,7 +1654,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "HashiCorp exam page",
    "vendor_source_url": "https://developer.hashicorp.com/certifications/terraform-advanced",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/hashicorp-certified-terraform-authoring-and-operations-advanced-study-guide/"
   },
   {
@@ -1714,7 +1669,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "HashiCorp exam page",
    "vendor_source_url": "https://developer.hashicorp.com/certifications/vault-advanced",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": ""
   },
   {
@@ -1924,7 +1879,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "Linux Foundation exam page",
    "vendor_source_url": "https://training.linuxfoundation.org/certification/besu-certified-professional/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/bcp-besu-certified-professional-study-guide/"
   },
   {
@@ -1939,7 +1894,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "Linux Foundation exam page",
    "vendor_source_url": "https://training.linuxfoundation.org/certification/certified-open-source-developer-for-enterprise-code/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/code-open-source-study-guide/"
   },
   {
@@ -1954,7 +1909,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "Linux Foundation exam page",
    "vendor_source_url": "https://training.linuxfoundation.org/certification/finos-certified-fdc3-practitioner/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/fcfp-finos-certified-fdc3-practitioner-exam-study-guide/"
   },
   {
@@ -1969,7 +1924,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "Linux Foundation exam page",
    "vendor_source_url": "https://training.linuxfoundation.org/certification/finos-open-source-developer-fsosd/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/finos-fsosd-exam-study-guide/"
   },
   {
@@ -1984,7 +1939,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "Linux Foundation exam page",
    "vendor_source_url": "https://training.linuxfoundation.org/certification/hyperledger-fabric-certified-practitioner-hfcp/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/hfcp-hyperledger-fabric-certified-practitioner/"
   },
   {
@@ -1999,7 +1954,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "Linux Foundation exam page",
    "vendor_source_url": "https://training.linuxfoundation.org/certification/certified-it-associate/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/lfca-linux-exam-study-guide/"
   },
   {
@@ -2014,7 +1969,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "Linux Foundation exam page",
    "vendor_source_url": "https://training.linuxfoundation.org/certification/model-context-protocol-associate-mcpa/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/model-context-protocol-associate-mcpa-study-guide/"
   },
   {
@@ -2029,7 +1984,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "Linux Foundation exam page",
    "vendor_source_url": "https://training.linuxfoundation.org/certification/opensearch-certified-associate/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/opensearch-certified-associate-study-guide/"
   },
   {
@@ -2044,7 +1999,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "Linux Foundation exam page",
    "vendor_source_url": "https://training.linuxfoundation.org/certification/pytorch-certified-associate-ptca/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/pytorch-certified-associate-study-guide/"
   },
   {
@@ -2059,7 +2014,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "Linux Foundation exam page",
    "vendor_source_url": "https://training.linuxfoundation.org/certification/linux-foundation-risc-v-foundational-associate/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/riscv-rvfa-study-guide/"
   },
   {
@@ -2074,7 +2029,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "Linux Foundation exam page",
    "vendor_source_url": "https://training.linuxfoundation.org/certification/secure-ai-associate-saia/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/secure-ai-associate-study-guide/"
   },
   {
@@ -2089,7 +2044,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "Linux Foundation exam page",
    "vendor_source_url": "https://training.linuxfoundation.org/certification/linux-foundation-certified-sysadmin-lfcs/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/lfcs-linux-exam-study-guide/"
   },
   {
@@ -2104,7 +2059,7 @@
    "regional_prices": "by region",
    "vendor_source": "Exam page",
    "vendor_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/ai-business-professional/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/ab-730-study-guide-ai-business-professional-exam-prep/"
   },
   {
@@ -2119,7 +2074,7 @@
    "regional_prices": "by region",
    "vendor_source": "Exam page",
    "vendor_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/ai-transformation-leader/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/ab-731-study-guide-ai-transformation-leader-exam/"
   },
   {
@@ -2134,7 +2089,7 @@
    "regional_prices": "by region",
    "vendor_source": "Exam page",
    "vendor_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/copilot-and-agent-administration-fundamentals/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/ab-900-copilot-fundamentals/"
   },
   {
@@ -2149,7 +2104,7 @@
    "regional_prices": "by region",
    "vendor_source": "Exam page",
    "vendor_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/exams/ai-901/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/ai-901-azure-ai-fundamentals/"
   },
   {
@@ -2164,7 +2119,7 @@
    "regional_prices": "by region",
    "vendor_source": "Exam page",
    "vendor_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/az-900-azure-exam-study-guide/"
   },
   {
@@ -2179,7 +2134,7 @@
    "regional_prices": "by region",
    "vendor_source": "Exam page",
    "vendor_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-data-fundamentals/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/dp-900-azure-exam-study-guide/"
   },
   {
@@ -2194,7 +2149,7 @@
    "regional_prices": "by region",
    "vendor_source": "Exam page",
    "vendor_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/power-platform-fundamentals/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/pl-900-power-platform-exam-study-guide/"
   },
   {
@@ -2209,7 +2164,7 @@
    "regional_prices": "by region",
    "vendor_source": "Exam page",
    "vendor_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/security-compliance-and-identity-fundamentals/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/sc-900-azure-exam-study-guide/"
   },
   {
@@ -2224,7 +2179,7 @@
    "regional_prices": "",
    "vendor_source": "Exam page",
    "vendor_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/mos-excel-associate-m365-apps/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/mo-210-microsoft-excel-microsoft-365-apps-study-guide/"
   },
   {
@@ -2239,7 +2194,7 @@
    "regional_prices": "by region",
    "vendor_source": "Exam page",
    "vendor_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/exams/ab-100/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/ab-100-study-guide-agentic-ai-solutions-architect/"
   },
   {
@@ -2254,7 +2209,7 @@
    "regional_prices": "by region",
    "vendor_source": "Exam page",
    "vendor_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/d365-sales-ai-consultant-associate/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/dynamics-365-sales-ai-consultant-study-guide/"
   },
   {
@@ -2269,7 +2224,7 @@
    "regional_prices": "by region",
    "vendor_source": "Exam page",
    "vendor_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/d365-contact-center-ai-engineer-associate/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/microsoft-dynamics-365-contact-center-ai-engineer-associate-study-guide/"
   },
   {
@@ -2284,7 +2239,7 @@
    "regional_prices": "by region",
    "vendor_source": "Exam page",
    "vendor_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/power-platform-developer-associate/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": ""
   },
   {
@@ -2299,7 +2254,7 @@
    "regional_prices": "by region",
    "vendor_source": "Exam page",
    "vendor_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/ai-services-administrator-associate/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/microsoft-365-and-ai-services-administrator-associate-study-guide/"
   },
   {
@@ -2314,7 +2269,7 @@
    "regional_prices": "by region",
    "vendor_source": "Exam page",
    "vendor_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-apps-and-agents-developer-associate/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/ai-103-study-guide-azure-ai-apps-agents/"
   },
   {
@@ -2329,7 +2284,7 @@
    "regional_prices": "by region",
    "vendor_source": "Exam page",
    "vendor_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-cloud-developer-associate/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/ai-200-azure-ai-engineer/"
   },
   {
@@ -2344,7 +2299,7 @@
    "regional_prices": "by region",
    "vendor_source": "Exam page",
    "vendor_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/operationalizing-machine-learning-and-generative-ai-solutions/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/ai-300-mlops-generative-ai-study-guide/"
   },
   {
@@ -2359,7 +2314,7 @@
    "regional_prices": "by region",
    "vendor_source": "Exam page",
    "vendor_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/exams/ai-500/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/microsoft-multi-agent-ai-solutions-expert-study-guide/"
   },
   {
@@ -2374,7 +2329,7 @@
    "regional_prices": "by region",
    "vendor_source": "Exam page",
    "vendor_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-administrator/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/az-104-azure-exam-study-guide/"
   },
   {
@@ -2389,7 +2344,7 @@
    "regional_prices": "by region",
    "vendor_source": "Exam page",
    "vendor_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-for-sap-workloads-specialty/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/az-120-azure-exam-study-guide/"
   },
   {
@@ -2404,7 +2359,7 @@
    "regional_prices": "by region",
    "vendor_source": "Exam page",
    "vendor_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-virtual-desktop-specialty/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/az-140-azure-exam-study-guide/"
   },
   {
@@ -2419,7 +2374,7 @@
    "regional_prices": "by region",
    "vendor_source": "Exam page",
    "vendor_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/exams/az-305/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/az-305-azure-exam-study-guide/"
   },
   {
@@ -2434,7 +2389,7 @@
    "regional_prices": "by region",
    "vendor_source": "Exam page",
    "vendor_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/exams/az-400/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/az-400-azure-exam-study-guide/"
   },
   {
@@ -2449,7 +2404,7 @@
    "regional_prices": "by region",
    "vendor_source": "Exam page",
    "vendor_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/exams/az-401/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/microsoft-agentic-devops-engineer-expert-study-guide/"
   },
   {
@@ -2464,7 +2419,7 @@
    "regional_prices": "by region",
    "vendor_source": "Exam page",
    "vendor_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-network-engineer-associate/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/az-700-azure-exam-study-guide/"
   },
   {
@@ -2479,7 +2434,7 @@
    "regional_prices": "by region",
    "vendor_source": "Exam page",
    "vendor_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/exams/az-802/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/windows-server-administrator-associate-study-guide/"
   },
   {
@@ -2494,7 +2449,7 @@
    "regional_prices": "by region",
    "vendor_source": "Exam page",
    "vendor_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-database-administrator-associate/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/dp-300-azure-exam-study-guide/"
   },
   {
@@ -2509,7 +2464,7 @@
    "regional_prices": "by region",
    "vendor_source": "Exam page",
    "vendor_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-cosmos-db-developer-specialty/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/dp-420-azure-exam-study-guide/"
   },
   {
@@ -2524,7 +2479,7 @@
    "regional_prices": "by region",
    "vendor_source": "Exam page",
    "vendor_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/fabric-analytics-engineer-associate/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/dp-600-implement-analytics-solutions-microsoft-fabric-study-guide/"
   },
   {
@@ -2539,7 +2494,7 @@
    "regional_prices": "by region",
    "vendor_source": "Exam page",
    "vendor_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/fabric-data-engineer-associate/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/dp-700-fabric-exam-study-guide/"
   },
   {
@@ -2554,7 +2509,7 @@
    "regional_prices": "by region",
    "vendor_source": "Exam page",
    "vendor_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/d365-functional-consultant-customer-service-v3/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/mb-230-dynamics-365-customer-service/"
   },
   {
@@ -2569,7 +2524,7 @@
    "regional_prices": "by region",
    "vendor_source": "Exam page",
    "vendor_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/d365-functional-consultant-financials/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/mb-310-dynamics-365-finance/"
   },
   {
@@ -2584,13 +2539,13 @@
    "regional_prices": "by region",
    "vendor_source": "Exam page",
    "vendor_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/d365-functional-consultant-supply-chain-management/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/mb-330-dynamics-365-supply-chain/"
   },
   {
    "vendor": "Microsoft",
    "exam_code": "MB-500",
-   "exam_name": "Microsoft Dynamics 365: Finance and Operations Apps Developer",
+   "exam_name": "Developing Finance and Operations Apps with Dynamics 365",
    "level": "Associate",
    "price_usd": "165",
    "note": "Price from Microsoft's exam price list as shown on this page",
@@ -2599,7 +2554,7 @@
    "regional_prices": "by region",
    "vendor_source": "Exam page",
    "vendor_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/d365-finance-and-operations-apps-developer-associate/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/mb-500-dynamics-365-apps-developer/"
   },
   {
@@ -2614,7 +2569,7 @@
    "regional_prices": "by region",
    "vendor_source": "Exam page",
    "vendor_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/d365-business-central-functional-consultant-associate/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/mb-800-study-guide-business-central/"
   },
   {
@@ -2629,7 +2584,7 @@
    "regional_prices": "by region",
    "vendor_source": "Exam page",
    "vendor_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/d365-business-central-developer-associate/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/mb-820-study-guide-business-central-developer/"
   },
   {
@@ -2644,7 +2599,7 @@
    "regional_prices": "by region",
    "vendor_source": "Exam page",
    "vendor_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/modern-desktop/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/md-102-study-guide-endpoint-administrator/"
   },
   {
@@ -2659,7 +2614,7 @@
    "regional_prices": "by region",
    "vendor_source": "Exam page",
    "vendor_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/m365-teams-administrator-associate/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/ms-700-microsoft-365-exam-study-guide/"
   },
   {
@@ -2674,7 +2629,7 @@
    "regional_prices": "by region",
    "vendor_source": "Exam page",
    "vendor_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/m365-collaboration-communications-systems-engineer/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/ms-721-study-guide-teams-voice-engineer/"
   },
   {
@@ -2689,7 +2644,7 @@
    "regional_prices": "by region",
    "vendor_source": "Exam page",
    "vendor_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/pl-300-power-bi-exam-study-guide/"
   },
   {
@@ -2704,7 +2659,7 @@
    "regional_prices": "by region",
    "vendor_source": "Exam page",
    "vendor_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/exams/sc-100/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/sc-100-azure-exam-study-guide/"
   },
   {
@@ -2719,7 +2674,7 @@
    "regional_prices": "by region",
    "vendor_source": "Exam page",
    "vendor_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/security-operations-analyst/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/sc-200-azure-exam-study-guide/"
   },
   {
@@ -2734,7 +2689,7 @@
    "regional_prices": "by region",
    "vendor_source": "Exam page",
    "vendor_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/identity-and-access-administrator/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/sc-300-azure-exam-study-guide/"
   },
   {
@@ -2749,7 +2704,7 @@
    "regional_prices": "by region",
    "vendor_source": "Exam page",
    "vendor_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/information-security-administrator/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/sc-401-information-security-administrator/"
   },
   {
@@ -2824,7 +2779,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "NVIDIA certification page",
    "vendor_source_url": "https://www.nvidia.com/en-us/learn/certification/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/nvidia-accelerated-data-science-associate-study-guide/"
   },
   {
@@ -2839,7 +2794,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "NVIDIA certification page",
    "vendor_source_url": "https://www.nvidia.com/en-us/learn/certification/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/nvidia-ai-infrastructure-operations-study-guide/"
   },
   {
@@ -2854,7 +2809,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "NVIDIA certification page",
    "vendor_source_url": "https://www.nvidia.com/en-us/learn/certification/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/nvidia-certified-associate-ai-model-and-application-development-study-guide/"
   },
   {
@@ -2869,7 +2824,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "NVIDIA certification page",
    "vendor_source_url": "https://www.nvidia.com/en-us/learn/certification/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/nvidia-certified-associate-ai-power-and-cooling-study-guide/"
   },
   {
@@ -2884,7 +2839,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "NVIDIA certification page",
    "vendor_source_url": "https://www.nvidia.com/en-us/learn/certification/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/nca-genl-study-guide/"
   },
   {
@@ -2899,7 +2854,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "NVIDIA certification page",
    "vendor_source_url": "https://www.nvidia.com/en-us/learn/certification/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/nvidia-generative-ai-multimodal-study-guide/"
   },
   {
@@ -2914,7 +2869,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "NVIDIA certification page",
    "vendor_source_url": "https://www.nvidia.com/en-us/learn/certification/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/nvidia-certified-associate-openusd-foundations-and-workflows-study-guide/"
   },
   {
@@ -2929,7 +2884,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "NVIDIA certification page",
    "vendor_source_url": "https://www.nvidia.com/en-us/learn/certification/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/nvidia-agentic-ai-ncp-aai-study-guide/"
   },
   {
@@ -2944,7 +2899,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "NVIDIA certification page",
    "vendor_source_url": "https://www.nvidia.com/en-us/learn/certification/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/nvidia-accelerated-data-science-study-guide/"
   },
   {
@@ -2959,7 +2914,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "NVIDIA certification page",
    "vendor_source_url": "https://www.nvidia.com/en-us/learn/certification/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/nvidia-certified-professional-generative-ai-llms-study-guide/"
   },
   {
@@ -2974,7 +2929,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "NVIDIA certification page",
    "vendor_source_url": "https://www.nvidia.com/en-us/learn/certification/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/openusd-development-study-guide/"
   },
   {
@@ -2989,7 +2944,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "NVIDIA certification page",
    "vendor_source_url": "https://www.nvidia.com/en-us/learn/certification/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/nvidia-ai-infrastructure-ncp-aii-study-guide/"
   },
   {
@@ -3004,7 +2959,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "NVIDIA certification page",
    "vendor_source_url": "https://www.nvidia.com/en-us/learn/certification/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/nvidia-certified-professional-ai-rack-and-interconnect-study-guide/"
   },
   {
@@ -3019,7 +2974,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "NVIDIA certification page",
    "vendor_source_url": "https://www.nvidia.com/en-us/learn/certification/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/nvidia-ai-networking-professional-study-guide/"
   },
   {
@@ -3034,7 +2989,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "NVIDIA certification page",
    "vendor_source_url": "https://www.nvidia.com/en-us/learn/certification/",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/nvidia-ai-operations-study-guide/"
   },
   {
@@ -3049,7 +3004,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "Oracle University",
    "vendor_source_url": "https://blogs.oracle.com/oracleuniversity/oci-certification-learning-paths-and-exams-2026-updates-now-available",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/oracle-cloud-infrastructure-architect-associate-study-guide/"
   },
   {
@@ -3064,7 +3019,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "Oracle University",
    "vendor_source_url": "https://blogs.oracle.com/oracleuniversity/oci-certification-learning-paths-and-exams-2026-updates-now-available",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/oracle-cloud-infrastructure-foundations-associate-study-guide/"
   },
   {
@@ -3079,7 +3034,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "Oracle University",
    "vendor_source_url": "https://blogs.oracle.com/oracleuniversity/oci-certification-learning-paths-and-exams-2026-updates-now-available",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/oracle-cloud-infrastructure-ai-foundations-associate-study-guide/"
   },
   {
@@ -3094,7 +3049,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "Oracle University",
    "vendor_source_url": "https://blogs.oracle.com/oracleuniversity/oci-certification-learning-paths-and-exams-2026-updates-now-available",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/oracle-multicloud-foundations-associate-study-guide/"
   },
   {
@@ -3109,7 +3064,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "Oracle University",
    "vendor_source_url": "https://blogs.oracle.com/oracleuniversity/oci-certification-learning-paths-and-exams-2026-updates-now-available",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/oracle-agentic-ai-foundations-associate-study-guide/"
   },
   {
@@ -3124,7 +3079,7 @@
    "regional_prices": "same worldwide",
    "vendor_source": "Oracle University",
    "vendor_source_url": "https://blogs.oracle.com/oracleuniversity/oci-certification-learning-paths-and-exams-2026-updates-now-available",
-   "checked": "2026-12-14",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/oracle-ai-database-foundations-associate-study-guide/"
   },
   {
@@ -3970,21 +3925,6 @@
   {
    "vendor": "Salesforce",
    "exam_code": "",
-   "exam_name": "Salesforce Certified Public Sector Solutions Consultant",
-   "level": "Consultant",
-   "price_usd": "150",
-   "note": "Limited price until 27 Apr 2027 (then not stated)",
-   "beta_price_now": "",
-   "last_exam_day_if_retiring": "",
-   "regional_prices": "by region",
-   "vendor_source": "Exam guide",
-   "vendor_source_url": "https://trailheadacademy.salesforce.com/certificate/exam-public-sector-solutions-consultant---PubSec-Con-201",
-   "checked": "2026-12-14",
-   "study_guide_url": "https://ravikirans.com/salesforce-public-sector-solutions-consultant-study-guide/"
-  },
-  {
-   "vendor": "Salesforce",
-   "exam_code": "",
    "exam_name": "Salesforce Certified Agentforce Field Service and Operations Consultant",
    "level": "Consultant",
    "price_usd": "200",
@@ -4540,21 +4480,6 @@
   {
    "vendor": "Salesforce",
    "exam_code": "",
-   "exam_name": "Salesforce Certified B2B Solution Architect",
-   "level": "Architect",
-   "price_usd": "400",
-   "note": "Retiring: certification retires 1 February 2027",
-   "beta_price_now": "",
-   "last_exam_day_if_retiring": "",
-   "regional_prices": "by region",
-   "vendor_source": "Exam guide",
-   "vendor_source_url": "https://help.salesforce.com/s/articleView?id=005299472&type=1",
-   "checked": "2026-12-14",
-   "study_guide_url": ""
-  },
-  {
-   "vendor": "Salesforce",
-   "exam_code": "",
    "exam_name": "Salesforce Certified B2C Solution Architect",
    "level": "Architect",
    "price_usd": "400",
@@ -4999,7 +4924,7 @@
    "regional_prices": "",
    "vendor_source": "TCM exam page",
    "vendor_source_url": "https://certifications.tcm-sec.com/phda/",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/practical-help-desk-associate-phda-study-guide/"
   },
   {
@@ -5014,7 +4939,7 @@
    "regional_prices": "",
    "vendor_source": "TCM exam page",
    "vendor_source_url": "https://certifications.tcm-sec.com/papa/",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/practical-ai-pentest-associate-papa-study-guide/"
   },
   {
@@ -5029,7 +4954,7 @@
    "regional_prices": "",
    "vendor_source": "TCM exam page",
    "vendor_source_url": "https://certifications.tcm-sec.com/pipa/",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/practical-iot-pentest-associate-pipa-study-guide/"
   },
   {
@@ -5044,7 +4969,7 @@
    "regional_prices": "",
    "vendor_source": "TCM exam page",
    "vendor_source_url": "https://certifications.tcm-sec.com/pjpt/",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/practical-junior-penetration-tester-pjpt-study-guide/"
   },
   {
@@ -5059,7 +4984,7 @@
    "regional_prices": "",
    "vendor_source": "TCM exam page",
    "vendor_source_url": "https://certifications.tcm-sec.com/pmpa/",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/practical-mobile-pentest-associate-pmpa-study-guide/"
   },
   {
@@ -5074,7 +4999,7 @@
    "regional_prices": "",
    "vendor_source": "TCM exam page",
    "vendor_source_url": "https://certifications.tcm-sec.com/psaa/",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/practical-soc-analyst-associate-psaa-study-guide/"
   },
   {
@@ -5089,7 +5014,7 @@
    "regional_prices": "",
    "vendor_source": "TCM exam page",
    "vendor_source_url": "https://certifications.tcm-sec.com/pwpa/",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/practical-web-pentest-associate-pwpa-study-guide/"
   },
   {
@@ -5104,7 +5029,7 @@
    "regional_prices": "",
    "vendor_source": "TCM exam page",
    "vendor_source_url": "https://certifications.tcm-sec.com/porp/",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/practical-osint-research-professional-porp-study-guide/"
   },
   {
@@ -5119,7 +5044,7 @@
    "regional_prices": "",
    "vendor_source": "TCM exam page",
    "vendor_source_url": "https://certifications.tcm-sec.com/pmrp/",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/practical-malware-research-professional-pmrp-study-guide/"
   },
   {
@@ -5134,7 +5059,7 @@
    "regional_prices": "",
    "vendor_source": "TCM exam page",
    "vendor_source_url": "https://certifications.tcm-sec.com/pnpt/",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/practical-network-penetration-tester-pnpt-study-guide/"
   },
   {
@@ -5149,7 +5074,7 @@
    "regional_prices": "",
    "vendor_source": "TCM exam page",
    "vendor_source_url": "https://certifications.tcm-sec.com/psap/",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/practical-soc-analyst-professional-psap-study-guide/"
   },
   {
@@ -5164,7 +5089,7 @@
    "regional_prices": "",
    "vendor_source": "TCM exam page",
    "vendor_source_url": "https://certifications.tcm-sec.com/pwpp/",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/practical-web-pentest-professional-pwpp-study-guide/"
   },
   {
@@ -5179,7 +5104,7 @@
    "regional_prices": "",
    "vendor_source": "TCM exam page",
    "vendor_source_url": "https://certifications.tcm-sec.com/pwpe/",
-   "checked": "2026-12-18",
+   "checked": "2027-01-01",
    "study_guide_url": "https://ravikirans.com/practical-web-pentest-expert-pwpe-study-guide/"
   }
  ]
